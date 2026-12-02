@@ -5,6 +5,8 @@ description: "Release notes for OpenRBQM packages."
 
 ## Releases Q4 2026
 
+- [gsm.datasim v2.2.0](https://github.com/Gilead-Public/gsm.datasim/releases/tag/v2.2.0) — 2026-11-25 — This minor release makes gsm.datasim the source of the shared gsm test data: it builds the bundles that gsm.core serves, and publishes them automatically.
+- [gsm.datasim v2.1.0](https://github.com/Gilead-Public/gsm.datasim/releases/tag/v2.1.0) — 2026-11-02 — This minor release adds simulated data for the IP Compliance (IP non-starters and premature treatment discontinuation) and Repeat Measurements analytics, and keeps longitudinal snapshots consistent from one snapshot to the next.
 - [gsm.utils v0.4.1](https://github.com/Gilead-Public/gsm.utils/releases/tag/v0.4.1) — 2026-10-30 — This patch release introduces helpers for adding additional files to package websites.
 - [qcthat v1.2.0](https://github.com/Gilead-Public/qcthat/releases/tag/v1.2.0) — 2026-10-26 — This minor release focuses primarily on GitHub Actions, with one new feature and completion of a previous feature.
 - [workr v1.1.1](https://github.com/Gilead-Public/workr/releases/tag/v1.1.1) — 2026-10-20 — Added a qualification test suite (`tests/testthat/test-qual_T*.R`) for the
