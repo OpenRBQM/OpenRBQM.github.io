@@ -231,6 +231,17 @@
   .talks .pair { display:grid; grid-template-columns:1fr 1fr; gap:24px 28px; }
   .talks > div:has(> h3), .talks .pair > .talk { display:flex; flex-direction:column; }
   .talks > div:has(> h3) > .talk, .talks > div:has(> h3) > .pair { flex:1; }
+  .slide.s-talks { padding-top:44px; }
+  .slide.s-talks h2 { font-size:52px; margin-bottom:0; }
+  .slide.s-talks h3 { margin:12px 0 8px; white-space:nowrap; letter-spacing:.12em; }
+  .slide.s-talks .talks { margin-bottom:6px; gap:20px 24px; }
+  .slide.s-talks .talk { padding:12px 20px; }
+  .slide.s-talks .talk .t { font-size:25px; margin:4px 0 6px; }
+  .slide.s-talks .talk .who { font-size:18px; }
+  .slide.s-talks .talks.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .slide.s-talks .talks.rp { grid-template-columns:1fr 1fr; }
+  .slide.s-talks .talk.next { display:block; padding:10px 20px; }
+  .slide.s-talks .talk.next .t { font-size:23px; margin:2px 0 2px; }
   .talk.comm { border-left-color:var(--spec-6); background:color-mix(in srgb, var(--spec-6) 7%, var(--card)); }
   .talk .cbadge { margin-left:10px; padding:2px 10px; border-radius:99px; background:color-mix(in srgb, var(--spec-6) 18%, transparent); color:var(--mark-6); letter-spacing:.08em; text-transform:uppercase; font-weight:600; }
 
@@ -266,7 +277,7 @@
   <div class="stats four">
     <div class="stat"><div class="label">Metrics</div><div class="figure">28</div><div class="small">9 released · <span class="q4n">4 in Q4</span> · <span class="commn">15 community</span></div></div>
     <div class="stat"><div class="label">Reports</div><div class="figure">10</div><div class="small">4 released · <span class="q4n">4 in Q4</span> · <span class="commn">2 community</span></div></div>
-    <div class="stat"><div class="label">Presentations</div><div class="figure">7</div><div class="small"><span class="q4n">2 best in stream</span> · <span class="commn">1 community</span></div></div>
+    <div class="stat"><div class="label">Presentations</div><div class="figure">8</div><div class="small"><span class="q4n">2 best in stream</span> · <span class="commn">2 community</span></div></div>
     <div class="stat"><div class="label">Open-source releases</div><div class="figure">61</div><div class="small">56 gsm · <span class="commn">5 community</span> · 1,340 PRs</div></div>
   </div>
   <ul class="hexlist">
@@ -274,7 +285,7 @@
     <li><b class="lead">New reports:</b> Eligibility (CTQ), Premature Deaths, IP Monitoring and Repeat Measurements, each with a live example you can open.</li>
     <li><b class="lead">Coming in Q4:</b> an action-weighted Site Risk Score, the gsm.dash CTQ Oversight Dashboard, Site Burden and Enrollment Share KRIs, and AE severity grading.</li>
     <li class="comm"><b class="lead">Community collaboration:</b> the <a href="https://github.com/IMPALA-Consortium">IMPALA Consortium</a> built 15 metrics and 2 reports on the gsm framework this year, in gsm.studykri, gsm.ctas and gsm.timez.</li>
-    <li><b class="lead">Presentations:</b> 7 talks at PHUSE US Connect, a PHUSE Single Day Event, PHUSE EU Connect and R/Pharma, two of them best in stream.</li>
+    <li><b class="lead">Presentations:</b> 8 talks at PHUSE US Connect, a PHUSE Single Day Event, PHUSE EU Connect and R/Pharma, two of them best in stream.</li>
   </ul>
   <p class="source">Source: GitHub · 2026-01-01 → 2026-12-03 · Q4 = open pull requests on 2026-12-09 · community = IMPALA Consortium · PR counts include internal repos</p>
 </section>
@@ -292,7 +303,7 @@
       <tr><td>Premature Treatment Discontinuation Rate (v2)</td><td class="mono">PTDC</td><td>Site, Country</td><td class="mono">gsm.kri v1.8.0</td></tr>
       <tr><td>Repeat Measure: weight, heart rate, BP (2), respiratory rate, temperature</td><td class="mono">RM*</td><td>Site, Country</td><td class="mono">gsm.kri v1.8.0</td></tr>
       <tr class="q4"><td>Site Burden: active trials per PI</td><td class="mono">kri0022</td><td>Site</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/386">PR 386</a></td></tr>
-      <tr class="q4"><td>Enrollment Share, flagged by rank within study</td><td class="mono">kri0023</td><td>Site</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/387">PR 387</a></td></tr>
+      <tr class="q4"><td>Enrollment Share, flagged by rank within study</td><td class="mono">kri0021</td><td>Site</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/387">PR 387</a></td></tr>
       <tr class="q4"><td>High- and Low-Grade AE Proportion (severity grading)</td><td class="mono">kri0016–17</td><td>Site</td><td><span class="chip">draft</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/302">PR 302</a></td></tr>
       <tr class="comm"><td>Study-level bootstrap limits for 10 KRIs: labs, discontinuation, queries, data entry, data changes, screen failure, PK, I/E</td><td class="mono">kri0005–14</td><td>Site, Study</td><td><a class="mono-link" href="https://impala-consortium.github.io/gsm.studykri/">gsm.studykri v0.2.0</a></td></tr>
       <tr class="comm"><td>Anomaly detection with ctas: numeric, categorical, range-normalized, missingness</td><td class="mono">4 analyses</td><td>Site</td><td><a class="mono-link" href="https://impala-consortium.github.io/gsm.ctas/">gsm.ctas v0.1.0</a></td></tr>
@@ -338,35 +349,38 @@
       <div class="pkg"><div class="pk-head"><a href="https://impala-consortium.github.io/gsm.simaerep/">gsm.simaerep</a><span class="ver">v0.3.1</span></div><p>simaerep under-reporting detection for AEs, SAEs and protocol deviations.</p></div>
     </div>
     <div class="demo side">
-      <div class="frame"><img src="img/ctas.gif" alt="Animated tour, with short notes from Orange the cat, through the gsm.ctas Site CTAS example report: study status, flagged sites and a CTAS score chart by site with red and amber flag thresholds."></div>
+      <div class="frame"><img src="img/ctas.gif" alt="Animated tour, with short notes from OrangeBot, through the gsm.ctas Site CTAS example report: study status, flagged sites and a CTAS score chart by site with red and amber flag thresholds."></div>
       <p class="cap"><a class="go" href="https://impala-consortium.github.io/gsm.ctas/examples/Example_SiteCTASReport.html">Open the Site CTAS example →</a></p>
     </div>
   </div>
 </section>
 
 <!-- 16 -->
-<section class="slide" data-hue="6">
+<section class="slide s-talks" data-hue="6">
   <p class="kicker">Out in the community</p>
   <h2>Presentations</h2>
-  <h3 style="margin-top:14px">PHUSE US Connect · Austin, March</h3>
+  <h3>PHUSE US Connect · Austin, March</h3>
   <div class="talks three">
     <div class="talk award"><div class="kind">TALK <span class="badge">Best in stream</span></div><div class="t">{gsm} Operations: Implementing an Open Central Monitoring Framework</div><div class="who">Jeremy Wildfire, Spencer Childress, Jenn Krohn</div></div>
     <div class="talk award"><div class="kind">TALK <span class="badge">Best in stream</span></div><div class="t"><a href="https://github.com/Gilead-Public/workr/blob/dev/slides/index.qmd">{workr}: a very simple R data pipeline</a></div><div class="who">Zelos Zhu, Jeremy Wildfire · <a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/US/Austin/PAP_OS17.pdf">paper</a> · <a href="https://gilead-public.github.io/workr/articles/Overview.html">article</a></div></div>
     <div class="talk"><div class="kind">TALK</div><div class="t"><a href="https://gilead-public.github.io/qcthat/slides/introduction.html">Audit-Ready R Package Qualification with {qcthat}</a></div><div class="who">Natalia Andriychuk, Jon Harmon</div></div>
   </div>
-  <div class="talks three wide1">
-    <div><h3>PHUSE EU Connect · Glasgow, November</h3>
-      <div class="talk comm"><div class="kind">TALK · OS09 <span class="cbadge">IMPALA Consortium</span></div><div class="t"><a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PRE_OS09.pdf">Cross-Industry Evaluation of Open-Source R Packages for Clinical Trial Quality Management</a></div><div class="who">Bjoern Koneswarakantha (Roche), Allan Hummer (Boehringer Ingelheim) · <a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PAP_OS09.pdf">paper</a></div></div>
+  <div class="talks three">
+    <div><h3>PHUSE Single Day Event</h3>
+      <div class="talk"><div class="kind">TALK · FOSTER CITY, 6 AUGUST</div><div class="t">Reshaping, Not Replacing: Declarative Workflows with {workr} at the Human-Agent Boundary</div><div class="who">Zelos Zhu</div></div>
     </div>
-    <div class="span2"><h3>R/Pharma</h3>
+    <div class="span2"><h3>PHUSE EU Connect · Glasgow, November</h3>
       <div class="pair">
-        <div class="talk"><div class="kind">KEYNOTE</div><div class="t"><a href="https://jwildfire.github.io/keynote/">Building open-source clinical trial tools with agentic AI</a></div><div class="who">Jeremy Wildfire</div></div>
-        <div class="talk"><div class="kind">TALK</div><div class="t"><a href="https://gilead-public.github.io/qcthat/">Audit-Ready R Package Qualification with {qcthat}</a></div><div class="who">Natalia Andriychuk, Jon Harmon</div></div>
+        <div class="talk comm"><div class="kind">TALK · OS09 <span class="cbadge">IMPALA Consortium</span></div><div class="t"><a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PRE_OS09.pdf">Cross-Industry Evaluation of Open-Source R Packages for Clinical Trial Quality Management</a></div><div class="who">Bjoern Koneswarakantha (Roche), Allan Hummer (Boehringer Ingelheim) · <a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PAP_OS09.pdf">paper</a></div></div>
+        <div class="talk comm"><div class="kind">TALK <span class="cbadge">IMPALA Consortium</span></div><div class="t"><a href="https://impala-consortium.github.io/gsm.timez/">Longitudinal Funnel Plots for Determining KRI Thresholds: the {gsm.timez} R package</a></div><div class="who">Donato Rolo (Roche)</div></div>
       </div>
     </div>
   </div>
-  <h3>PHUSE Single Day Event · Foster City, 6 August</h3>
-  <div class="talk next"><div class="kind">TALK</div><div class="t">Reshaping, Not Replacing: Declarative Workflows with {workr} at the Human-Agent Boundary</div><div class="who">Zelos Zhu</div></div>
+  <h3>R/Pharma</h3>
+  <div class="talks rp">
+    <div class="talk next"><div class="kind">KEYNOTE</div><div class="t"><a href="https://jwildfire.github.io/keynote/">Building open-source clinical trial tools with agentic AI</a></div><div class="who">Jeremy Wildfire</div></div>
+    <div class="talk next"><div class="kind">TALK</div><div class="t"><a href="https://gilead-public.github.io/qcthat/">Audit-Ready R Package Qualification with {qcthat}</a></div><div class="who">Natalia Andriychuk, Jon Harmon</div></div>
+  </div>
 </section>
 
 <!-- 5: releases + PRs, one panel -->
@@ -394,7 +408,7 @@
   <p class="kicker">Example · gsm.kri v1.4.0</p>
   <h2>Eligibility (CTQ) Report</h2>
   <div class="demo">
-    <div class="frame"><img src="img/eligibility.gif" alt="Animated tour, with short notes from Orange the cat, through the Eligibility report example: participant overview, flagged sites and the listing of potentially ineligible participants."></div>
+    <div class="frame"><img src="img/eligibility.gif" alt="Animated tour, with short notes from OrangeBot, through the Eligibility report example: participant overview, flagged sites and the listing of potentially ineligible participants."></div>
     <p class="cap">Who may be ineligible, at which sites, and why. <a class="go" href="https://gilead-public.github.io/gsm.kri/examples/Example_Eligibility.html">Open the example report →</a></p>
   </div>
 </section>
@@ -404,7 +418,7 @@
   <p class="kicker">Example · gsm.kri v1.6.0</p>
   <h2>Premature Deaths Report</h2>
   <div class="demo">
-    <div class="frame"><img src="img/premature-deaths.gif" alt="Animated tour, with short notes from Orange the cat, through the Premature Deaths report example: study overview, site-level rates and the participant listing."></div>
+    <div class="frame"><img src="img/premature-deaths.gif" alt="Animated tour, with short notes from OrangeBot, through the Premature Deaths report example: study overview, site-level rates and the participant listing."></div>
     <p class="cap">Deaths within 90 days of enrollment, by site and country. <a class="go" href="https://gilead-public.github.io/gsm.kri/examples/Example_PrematureDeaths.html">Open the example report →</a></p>
   </div>
 </section>
@@ -414,7 +428,7 @@
   <p class="kicker">Example · gsm.kri v1.8.0</p>
   <h2>IP Monitoring Report</h2>
   <div class="demo">
-    <div class="frame"><img src="img/ip-monitoring.gif" alt="Animated tour, with short notes from Orange the cat, through the IP Monitoring report example: IP non-starters, treatment discontinuation and adherence by site."></div>
+    <div class="frame"><img src="img/ip-monitoring.gif" alt="Animated tour, with short notes from OrangeBot, through the IP Monitoring report example: IP non-starters, treatment discontinuation and adherence by site."></div>
     <p class="cap">IP non-starters and premature treatment discontinuation. <a class="go" href="https://gilead-public.github.io/gsm.kri/examples/Example_IPMonitoring.html">Open the example report →</a></p>
   </div>
 </section>
@@ -424,7 +438,7 @@
   <p class="kicker">Example · gsm.kri v1.9.0</p>
   <h2>Repeat Measurements Report</h2>
   <div class="demo">
-    <div class="frame"><img src="img/repeat-measurements.gif" alt="Animated tour, with short notes from Orange the cat, through the Repeat Measurements report example: a participant-by-measure grid of repeated vital-sign values and the measure listing."></div>
+    <div class="frame"><img src="img/repeat-measurements.gif" alt="Animated tour, with short notes from OrangeBot, through the Repeat Measurements report example: a participant-by-measure grid of repeated vital-sign values and the measure listing."></div>
     <p class="cap">Identical repeated vital-sign values, a data-integrity signal. <a class="go" href="https://gilead-public.github.io/gsm.kri/examples/Example_RepeatMeasurements.html">Open the example report →</a></p>
   </div>
 </section>
@@ -442,7 +456,7 @@
   <p class="kicker">Preview · gsm.kri PR 281</p>
   <h2>Action-weighted Site Risk Score <span class="chip">in review</span></h2>
   <div class="demo">
-    <div class="frame"><img src="img/site-risk-score-pr.gif" alt="Animated tour, with short notes from Orange the cat, through the preview Site KRI Overview report with the adjusted risk score column and highlighted recent actions."></div>
+    <div class="frame"><img src="img/site-risk-score-pr.gif" alt="Animated tour, with short notes from OrangeBot, through the preview Site KRI Overview report with the adjusted risk score column and highlighted recent actions."></div>
     <p class="cap">Original and action-adjusted scores side by side, with recent actions highlighted. <a class="go" href="https://gilead-public.github.io/gsm.kri/pr/281/dev/examples/Example_SiteReport.html">Open the preview →</a></p>
   </div>
 </section>
@@ -452,7 +466,7 @@
   <p class="kicker">Preview · gsm.dash PR 57</p>
   <h2>gsm.dash CTQ Oversight Dashboard <span class="chip">in review</span></h2>
   <div class="demo">
-    <div class="frame"><img src="img/gsm-dash.gif" alt="Animated tour, with short notes from Orange the cat, through the gsm.dash CTQ Oversight Dashboard preview: the portfolio table of 12 simulated studies is grouped by therapeutic area, then one study opens into its own view, with a card for each CTQ metric."></div>
+    <div class="frame"><img src="img/gsm-dash.gif" alt="Animated tour, with short notes from OrangeBot, through the gsm.dash CTQ Oversight Dashboard preview: the portfolio table of 12 simulated studies is grouped by therapeutic area, then one study opens into its own view, with a card for each CTQ metric."></div>
     <p class="cap">Group the portfolio, then drill down to a study, simulated data. <a class="go" href="https://gilead-public.github.io/gsm.dash/preview/portfolio.html">Open the preview →</a></p>
   </div>
 </section>
