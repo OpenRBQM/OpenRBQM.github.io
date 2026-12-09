@@ -13,7 +13,7 @@ description: "Publications, presentations, and updates from the OpenRBQM collabo
 
 ## 2026
 
-- **OpenRBQM: 2026 Year in Review.** End-of-year readout: releases, pull requests, new metrics, new reports and live examples. December 2026. [Slides](slides/year-in-review/2026/index.html)
+- **OpenRBQM: 2026 Year in Review.** End-of-year readout: releases, pull requests, new metrics, new reports and live examples. December 2026. [Slides](slides/year-in-review/2026/index.html) · [Annotated post](posts/2026-year-in-review/index.html)
 
 ## 2025
 

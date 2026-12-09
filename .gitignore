@@ -9,6 +9,7 @@
 *.html
 # Hand-written HTML decks are source, not render output.
 !slides/year-in-review/**/*.html
+!posts/**/*.html
 *.rmarkdown
 /.quarto/
 /_site/

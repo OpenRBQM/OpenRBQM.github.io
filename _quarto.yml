@@ -1,8 +1,9 @@
 project:
   type: website
-  # Hand-written HTML decks: published as-is, not rendered.
+  # Hand-written HTML decks and posts: published as-is, not rendered.
   resources:
     - "slides/year-in-review/**"
+    - "posts/**"
 
 # Cache computational output so the site builds even when the GitHub API is
 # unreachable or rate-limited. Re-runs only when a source .qmd changes.
