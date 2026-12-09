@@ -107,7 +107,8 @@
   table { border-collapse:collapse; width:100%; font-size:23px; }
   th { text-align:left; font-family:var(--mono); font-size:15px; font-weight:500; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); padding:0 14px 10px 0; border-bottom:2px solid var(--rule); }
   td { padding:9px 14px 9px 0; border-bottom:1px solid var(--rule); vertical-align:baseline; }
-  td.mono { font-family:var(--mono); font-size:19px; color:var(--soft); }
+  td.mono { font-family:var(--mono); font-size:19px; color:var(--soft); white-space:nowrap; }
+  td:has(.chip) { white-space:nowrap; }
   tr.int td { color:var(--soft); font-style:italic; }
   table.dense { font-size:21px; }
   table.dense td { padding:6px 14px 6px 0; }
@@ -153,6 +154,16 @@
   .cap .go { font-family:var(--mono); font-size:21px; white-space:nowrap; }
   .chip { display:inline-block; vertical-align:middle; margin-left:18px; font-family:var(--mono); font-size:18px; letter-spacing:.04em; padding:5px 14px; border-radius:99px; background:color-mix(in srgb, var(--hue) 16%, transparent); color:var(--hue-ink); position:relative; top:-10px; }
 
+
+  /* Q4 rows and tiles: the warm hue marks what is still in review */
+  tr.q4 td { background:color-mix(in srgb, var(--spec-1) 7%, transparent); }
+  tr.q4 .chip, .stat.q4 .label { color:var(--mark-1); }
+  tr.q4 .chip { background:color-mix(in srgb, var(--spec-1) 18%, transparent); margin:0 8px 0 0; top:0; font-size:15px; padding:3px 10px; }
+  .stat.q4::before { background:var(--spec-1); }
+  a.mono-link { font-family:var(--mono); font-size:18px; }
+  .panel { display:grid; grid-template-columns:1fr 1fr; gap:40px; flex:1; min-height:0; }
+  .panel h3 { margin:0 0 6px; }
+
   /* Presentations */
   .talks { display:grid; grid-template-columns:1fr 1fr; gap:28px 48px; margin-bottom:34px; }
   .talk { position:relative; background:var(--card); border:1px solid var(--rule); border-left:6px solid var(--hue); border-radius:10px; padding:18px 24px; }
@@ -185,110 +196,76 @@
   <div class="comb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </section>
 
-<!-- 2 -->
+<!-- 2: for the working group -->
 <section class="slide" data-hue="3">
-  <p class="kicker">The year at a glance</p>
-  <h2>Executive summary</h2>
+  <p class="kicker">For the working group</p>
+  <h2>What's new for central monitoring</h2>
   <div class="stats">
-    <div class="stat"><div class="label">Official releases</div><div class="figure">92</div><div class="small">across 20 packages</div></div>
-    <div class="stat"><div class="label">PRs opened</div><div class="figure">1,578</div><div class="small">1,340 merged</div></div>
-    <div class="stat"><div class="label">New metrics</div><div class="figure">10</div><div class="small">20 site, country and subject workflows</div></div>
-    <div class="stat"><div class="label">New reports</div><div class="figure">9</div><div class="small">4 open source · 5 internal</div></div>
+    <div class="stat"><div class="label">New metrics · 2026</div><div class="figure">9</div><div class="small">open source in gsm.kri</div></div>
+    <div class="stat"><div class="label">New reports · 2026</div><div class="figure">4</div><div class="small">each with a live example</div></div>
+    <div class="stat q4"><div class="label">Metrics · coming in Q4</div><div class="figure">4</div><div class="small">in review or draft</div></div>
+    <div class="stat q4"><div class="label">Reports · coming in Q4</div><div class="figure">4</div><div class="small">including the gsm.dash dashboard</div></div>
   </div>
   <ul class="hexlist">
-    <li><b class="lead">Steady delivery:</b> 92 releases (5 major, 43 minor, 44 patch); 56 shipped as open source.</li>
-    <li><b class="lead">Accelerating pace:</b> merged PRs grew from ~53/month in Q1 to ~247/month in Oct–Nov (4.7×); human-authored merges up 2.3×.</li>
-    <li><b class="lead">Expanded risk coverage:</b> Premature Death, IP Non-Starter, Treatment Discontinuation v2, six Repeat-Measure KRIs and a composite Site Risk Score.</li>
-    <li><b class="lead">New reporting:</b> 4 open-source <a href="https://gilead-public.github.io/gsm.kri/">gsm.kri</a> reports, plus 5 internal action and QTL tracking reports.</li>
-    <li><b class="lead">Open-source move:</b> gsm.core, gsm.kri, gsm.mapping and gsm.reporting moved to <a href="https://github.com/Gilead-Public">Gilead-Public</a> in September.</li>
+    <li><b class="lead">New metrics:</b> Premature Death (90 days), IP Non-Starter, Treatment Discontinuation v2, and six Repeat-Measure data-integrity KRIs for vital signs.</li>
+    <li><b class="lead">New reports:</b> Eligibility (CTQ), Premature Deaths, IP Monitoring and Repeat Measurements, each with a live example you can open.</li>
+    <li><b class="lead">Coming in Q4:</b> an action-weighted Site Risk Score, the gsm.dash CTQ Oversight Dashboard, Site Burden and Enrollment Share KRIs, and AE severity grading.</li>
+    <li><b class="lead">All open source:</b> everything here is in <a href="https://github.com/Gilead-Public/gsm.kri">gsm.kri</a> and <a href="https://github.com/Gilead-Public/gsm.dash">gsm.dash</a> on Gilead-Public.</li>
   </ul>
-  <p class="source">Source: GitHub API · 2026-01-01 → 2026-12-03 · core gsm suite = 23 repositories</p>
+  <p class="source">Source: GitHub · releases 2026-01-01 → 2026-12-03 · Q4 items are open pull requests as of 2026-12-09</p>
 </section>
 
-<!-- 3 -->
-<section class="slide" data-hue="4">
-  <p class="kicker">Releases</p>
-  <h2>92 official releases in 2026</h2>
-  <p class="sub">5 major · 43 minor · 44 patch · 56 open source · 20 of 23 core repositories released</p>
-  <div class="cols">
-    <div><!--CHART:releases--><svg class="chart" viewBox="0 0 900 442" role="img" aria-label="Releases in 2026 by package. gsm.kri 10, gsm.core 8, gsm.mapping 7, gsm.qtl 7, gsm.reporting 6, qcthat 5, gsm.datasim 4, workr 3, gsm.utils 3, gsm.viz 2, gsm.vizr 1, and 36 across 9 internal packages."><polygon points="259.0,11.0 266.8,15.5 266.8,24.5 259.0,29.0 251.2,24.5 251.2,15.5" style="fill:var(--spec-1)"/><text x="276" y="27" class="lg" >Major</text><polygon points="389.0,11.0 396.8,15.5 396.8,24.5 389.0,29.0 381.2,24.5 381.2,15.5" style="fill:var(--spec-3)"/><text x="406" y="27" class="lg" >Minor</text><polygon points="519.0,11.0 526.8,15.5 526.8,24.5 519.0,29.0 511.2,24.5 511.2,15.5" style="fill:var(--spec-4)"/><text x="536" y="27" class="lg" >Patch</text><text x="236" y="74" class="lbl" text-anchor="end">gsm.kri</text><rect x="250" y="58" width="97" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="350" y="58" width="63.66666666666667" height="20" rx="4" style="fill:var(--spec-4)"/><text x="424.6666666666667" y="74" class="val" >10</text><text x="236" y="106" class="lbl" text-anchor="end">gsm.core</text><rect x="250" y="90" width="47" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="300" y="90" width="80.33333333333334" height="20" rx="4" style="fill:var(--spec-4)"/><text x="391.33333333333337" y="106" class="val" >8</text><text x="236" y="138" class="lbl" text-anchor="end">gsm.mapping</text><rect x="250" y="122" width="30.333333333333336" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="283.3333333333333" y="122" width="80.33333333333334" height="20" rx="4" style="fill:var(--spec-4)"/><text x="374.66666666666663" y="138" class="val" >7</text><text x="236" y="170" class="lbl" text-anchor="end">gsm.qtl</text><rect x="250" y="154" width="63.66666666666667" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="316.6666666666667" y="154" width="47" height="20" rx="4" style="fill:var(--spec-4)"/><text x="374.6666666666667" y="170" class="val" >7</text><text x="236" y="202" class="lbl" text-anchor="end">gsm.reporting</text><rect x="250" y="186" width="97" height="20" rx="4" style="fill:var(--spec-4)"/><text x="358" y="202" class="val" >6</text><text x="236" y="234" class="lbl" text-anchor="end">qcthat</text><rect x="250" y="218" width="30.333333333333336" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="283.3333333333333" y="218" width="47" height="20" rx="4" style="fill:var(--spec-4)"/><text x="341.3333333333333" y="234" class="val" >5</text><text x="236" y="266" class="lbl" text-anchor="end">gsm.datasim</text><rect x="250" y="250" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-1)"/><rect x="266.6666666666667" y="250" width="30.333333333333336" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="300" y="250" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-4)"/><text x="324.6666666666667" y="266" class="val" >4</text><text x="236" y="298" class="lbl" text-anchor="end">workr</text><rect x="250" y="282" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-1)"/><rect x="266.6666666666667" y="282" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="283.33333333333337" y="282" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-4)"/><text x="308.00000000000006" y="298" class="val" >3</text><text x="236" y="330" class="lbl" text-anchor="end">gsm.utils</text><rect x="250" y="314" width="30.333333333333336" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="283.3333333333333" y="314" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-4)"/><text x="308" y="330" class="val" >3</text><text x="236" y="362" class="lbl" text-anchor="end">gsm.viz</text><rect x="250" y="346" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-3)"/><rect x="266.6666666666667" y="346" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-4)"/><text x="291.33333333333337" y="362" class="val" >2</text><text x="236" y="394" class="lbl" text-anchor="end">gsm.vizr</text><rect x="250" y="378" width="13.666666666666668" height="20" rx="4" style="fill:var(--spec-3)"/><text x="274.6666666666667" y="394" class="val" >1</text><text x="236" y="426" class="lbl int" text-anchor="end">9 internal packages</text><rect x="250" y="410" width="63.66666666666667" height="20" rx="4" style="fill:var(--rule)"/><rect x="316.6666666666667" y="410" width="313.6666666666667" height="20" rx="4" style="fill:var(--rule)"/><rect x="633.3333333333334" y="410" width="213.66666666666669" height="20" rx="4" style="fill:var(--rule)"/><text x="858" y="426" class="val" >36</text></svg><!--/CHART--></div>
-    <div>
-      <h3>Most releases</h3>
-      <ul class="hexlist">
-        <li><a href="https://github.com/Gilead-Public/gsm.kri">gsm.kri</a>: 10 (v1.9.0)</li>
-        <li><a href="https://github.com/Gilead-Public/gsm.core">gsm.core</a>: 8 (v1.4.0)</li>
-        <li><a href="https://github.com/Gilead-Public/gsm.mapping">gsm.mapping</a>: 7 (v1.3.0)</li>
-        <li><a href="https://github.com/Gilead-Public/gsm.qtl">gsm.qtl</a>: 7 (v1.4.0)</li>
-        <li><a href="https://github.com/Gilead-Public/gsm.reporting">gsm.reporting</a>: 6 (v1.1.9)</li>
-      </ul>
-      <p class="note">Internal packages are grouped into one bar. PR-preview and data-snapshot tags (22) are excluded.</p>
-    </div>
-  </div>
-  <p class="source">Source: GitHub API · 2026-01-01 → 2026-12-03 · core gsm suite = 23 repositories</p>
-</section>
-
-<!-- 4 -->
-<section class="slide" data-hue="5">
-  <p class="kicker">Pull requests</p>
-  <h2>1,578 opened · 1,340 merged</h2>
-  <p class="sub">961 merged by people · 379 by automation · 13 active contributors</p>
-  <div class="cols">
-    <div><!--CHART:prs--><svg class="chart" viewBox="0 0 900 440" role="img" aria-label="Merged pull requests per month in 2026, from 62 in January to 265 in November; automation's share grows from September."><polygon points="65.0,11.0 72.8,15.5 72.8,24.5 65.0,29.0 57.2,24.5 57.2,15.5" style="fill:var(--spec-3)"/><text x="82" y="27" class="lg" >Merged by people</text><polygon points="325.0,11.0 332.8,15.5 332.8,24.5 325.0,29.0 317.2,24.5 317.2,15.5" style="fill:var(--spec-5)"/><text x="342" y="27" class="lg" >Merged by automation</text><line x1="56" x2="890" y1="400" y2="400" style="stroke:var(--rule)"/><text x="46" y="406" class="ax" text-anchor="end">0</text><line x1="56" x2="890" y1="285.3333333333333" y2="285.3333333333333" style="stroke:var(--rule)"/><text x="46" y="291.3333333333333" class="ax" text-anchor="end">100</text><line x1="56" x2="890" y1="170.66666666666666" y2="170.66666666666666" style="stroke:var(--rule)"/><text x="46" y="176.66666666666666" class="ax" text-anchor="end">200</text><line x1="56" x2="890" y1="56" y2="56" style="stroke:var(--rule)"/><text x="46" y="62" class="ax" text-anchor="end">300</text><rect x="68.13090909090909" y="328.90666666666664" width="51.556363636363635" height="71.09333333333333" style="fill:var(--spec-3)"/><text x="93.9090909090909" y="319.90666666666664" class="val" text-anchor="middle">62</text><text x="93.9090909090909" y="430" class="ax" text-anchor="middle">Jan</text><rect x="143.9490909090909" y="369.04" width="51.556363636363635" height="30.96" style="fill:var(--spec-3)"/><text x="169.72727272727272" y="360.04" class="val" text-anchor="middle">27</text><text x="169.72727272727272" y="430" class="ax" text-anchor="middle">Feb</text><rect x="219.7672727272727" y="325.4666666666667" width="51.556363636363635" height="74.53333333333333" style="fill:var(--spec-3)"/><rect x="219.7672727272727" y="319.73333333333335" width="51.556363636363635" height="5.733333333333333" style="fill:var(--spec-5)"/><text x="245.54545454545453" y="310.73333333333335" class="val" text-anchor="middle">70</text><text x="245.54545454545453" y="430" class="ax" text-anchor="middle">Mar</text><rect x="295.5854545454545" y="320.88" width="51.556363636363635" height="79.12" style="fill:var(--spec-3)"/><rect x="295.5854545454545" y="319.73333333333335" width="51.556363636363635" height="1.1466666666666667" style="fill:var(--spec-5)"/><text x="321.3636363636363" y="310.73333333333335" class="val" text-anchor="middle">70</text><text x="321.3636363636363" y="430" class="ax" text-anchor="middle">Apr</text><rect x="371.40363636363634" y="284.18666666666667" width="51.556363636363635" height="115.81333333333333" style="fill:var(--spec-3)"/><rect x="371.40363636363634" y="278.4533333333333" width="51.556363636363635" height="5.733333333333333" style="fill:var(--spec-5)"/><text x="397.18181818181813" y="269.4533333333333" class="val" text-anchor="middle">106</text><text x="397.18181818181813" y="430" class="ax" text-anchor="middle">May</text><rect x="447.22181818181815" y="325.4666666666667" width="51.556363636363635" height="74.53333333333333" style="fill:var(--spec-3)"/><rect x="447.22181818181815" y="309.41333333333336" width="51.556363636363635" height="16.053333333333335" style="fill:var(--spec-5)"/><text x="472.99999999999994" y="300.41333333333336" class="val" text-anchor="middle">79</text><text x="472.99999999999994" y="430" class="ax" text-anchor="middle">Jun</text><rect x="523.04" y="256.66666666666663" width="51.556363636363635" height="143.33333333333334" style="fill:var(--spec-3)"/><rect x="523.04" y="224.55999999999995" width="51.556363636363635" height="32.10666666666667" style="fill:var(--spec-5)"/><text x="548.8181818181818" y="215.55999999999995" class="val" text-anchor="middle">153</text><text x="548.8181818181818" y="430" class="ax" text-anchor="middle">Jul</text><rect x="598.8581818181818" y="326.61333333333334" width="51.556363636363635" height="73.38666666666667" style="fill:var(--spec-3)"/><rect x="598.8581818181818" y="319.73333333333335" width="51.556363636363635" height="6.880000000000001" style="fill:var(--spec-5)"/><text x="624.6363636363636" y="310.73333333333335" class="val" text-anchor="middle">70</text><text x="624.6363636363636" y="430" class="ax" text-anchor="middle">Aug</text><rect x="674.6763636363636" y="265.84000000000003" width="51.556363636363635" height="134.16" style="fill:var(--spec-3)"/><rect x="674.6763636363636" y="211.9466666666667" width="51.556363636363635" height="53.89333333333334" style="fill:var(--spec-5)"/><text x="700.4545454545454" y="202.9466666666667" class="val" text-anchor="middle">164</text><text x="700.4545454545454" y="430" class="ax" text-anchor="middle">Sep</text><rect x="750.4945454545453" y="244.0533333333333" width="51.556363636363635" height="155.9466666666667" style="fill:var(--spec-3)"/><rect x="750.4945454545453" y="138.55999999999997" width="51.556363636363635" height="105.49333333333334" style="fill:var(--spec-5)"/><text x="776.2727272727271" y="129.55999999999997" class="val" text-anchor="middle">228</text><text x="776.2727272727271" y="430" class="ax" text-anchor="middle">Oct</text><rect x="826.3127272727272" y="279.6" width="51.556363636363635" height="120.4" style="fill:var(--spec-3)"/><rect x="826.3127272727272" y="96.13333333333335" width="51.556363636363635" height="183.46666666666667" style="fill:var(--spec-5)"/><text x="852.090909090909" y="87.13333333333335" class="val" text-anchor="middle">265</text><text x="852.090909090909" y="430" class="ax" text-anchor="middle">Nov</text></svg><!--/CHART--></div>
-    <div>
-      <div class="stats two">
-        <div class="stat"><div class="label">Q1 (Jan–Mar)</div><div class="figure">~53</div><div class="small">merged / month</div></div>
-        <div class="stat"><div class="label">Oct–Nov</div><div class="figure">~247</div><div class="small">merged / month</div></div>
-      </div>
-      <ul class="hexlist">
-        <li><b class="lead">4.7×</b> overall PR throughput, start vs. end of year.</li>
-        <li><b class="lead">2.3×</b> human-authored merges (~51 → ~121/month).</li>
-        <li>Automation bots and dependabot absorbed routine updates.</li>
-      </ul>
-      <p class="note">December is partial (through Dec 3) and not charted.</p>
-    </div>
-  </div>
-  <p class="source">Source: GitHub API · 2026-01-01 → 2026-12-03 · core gsm suite = 23 repositories</p>
-</section>
-
-<!-- 5 -->
+<!-- 3: metrics -->
 <section class="slide" data-hue="2">
   <p class="kicker">New metrics</p>
-  <h2>10 metrics shipped in 2026</h2>
-  <p class="sub">20 new metric workflows · the gsm.kri metric library grew from 29 → 48 workflows</p>
+  <h2>9 new metrics in 2026, 4 more coming in Q4</h2>
+  <p class="sub">The gsm.kri metric library grew from 29 → 48 workflows this year</p>
   <table class="dense">
-    <thead><tr><th>Metric</th><th>Abbrev.</th><th>Level(s)</th><th>Package</th><th>Released</th></tr></thead>
+    <thead><tr><th>Metric</th><th>ID</th><th>Level(s)</th><th>Release</th></tr></thead>
     <tbody>
-      <tr><td>Premature Death Rate (90 days)</td><td class="mono">DTH90</td><td>Site, Country, Subject</td><td class="mono">gsm.kri</td><td class="mono">v1.5.0 · 2026-04-17</td></tr>
-      <tr><td>IP Non-Starter Rate</td><td class="mono">IPNS</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Premature Treatment Discontinuation Rate (v2)</td><td class="mono">PTDC</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Repeat Measure – Weight</td><td class="mono">RMW</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Repeat Measure – Heart Rate</td><td class="mono">RMHR</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Repeat Measure – Systolic BP</td><td class="mono">RMSBP</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Repeat Measure – Diastolic BP</td><td class="mono">RMDBP</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Repeat Measure – Respiratory Rate</td><td class="mono">RMRR</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr><td>Repeat Measure – Temperature</td><td class="mono">RMT</td><td>Site, Country</td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
-      <tr class="int"><td>Site Risk Score (composite)</td><td class="mono">SRS</td><td>Site</td><td class="mono">internal</td><td class="mono">v1.0.0 · 2026-07-29</td></tr>
+      <tr><td>Premature Death Rate (90 days)</td><td class="mono">DTH90</td><td>Site, Country, Subject</td><td class="mono">v1.5.0 · 2026-04-17</td></tr>
+      <tr><td>IP Non-Starter Rate</td><td class="mono">IPNS</td><td>Site, Country</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
+      <tr><td>Premature Treatment Discontinuation Rate (v2)</td><td class="mono">PTDC</td><td>Site, Country</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
+      <tr><td>Repeat Measure: Weight, Heart Rate, Systolic BP, Diastolic BP, Respiratory Rate, Temperature</td><td class="mono">RM*</td><td>Site, Country</td><td class="mono">v1.8.0 · 2026-11-02</td></tr>
+      <tr class="q4"><td>Site Burden: active trials per PI</td><td class="mono">kri0022</td><td>Site</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/386">PR 386</a></td></tr>
+      <tr class="q4"><td>Enrollment Share, flagged by rank within study</td><td class="mono">kri0023</td><td>Site</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/387">PR 387</a></td></tr>
+      <tr class="q4"><td>High-Grade and Low-Grade AE Proportion (severity grading)</td><td class="mono">kri0016–17</td><td>Site</td><td><span class="chip">draft</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/302">PR 302</a></td></tr>
     </tbody>
   </table>
-  <p class="note">The Premature Death subject-level workflow followed in gsm.kri v1.6.0 (2026-07-17). The open-source scoring approach: <a href="https://gilead-public.github.io/gsm.kri/articles/SiteRiskScore.html">Site Risk Score article</a>.</p>
+  <p class="note">RM* = RMW, RMHR, RMSBP, RMDBP, RMRR, RMT. The Premature Death subject-level workflow followed in v1.6.0 (2026-07-17).</p>
 </section>
 
-<!-- 6 -->
+<!-- 4: reports -->
 <section class="slide" data-hue="0">
   <p class="kicker">New reports</p>
-  <h2>9 reports shipped in 2026</h2>
-  <p class="sub">Risk-signal reporting in gsm.kri, plus internal action and QTL tracking</p>
+  <h2>4 new reports in 2026, 4 more coming in Q4</h2>
+  <p class="sub">Every released report has a live example built from simulated data</p>
   <table>
-    <thead><tr><th>Report</th><th>Package</th><th>Released</th><th>Focus</th></tr></thead>
+    <thead><tr><th>Report</th><th>What it shows</th><th>Release</th></tr></thead>
     <tbody>
-      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_Eligibility.html">Eligibility (CTQ) Report</a></td><td class="mono">gsm.kri</td><td class="mono">v1.4.0 · 2026-01-12</td><td>Critical-to-quality eligibility review</td></tr>
-      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_PrematureDeaths.html">Premature Deaths Report</a></td><td class="mono">gsm.kri</td><td class="mono">v1.6.0 · 2026-07-17</td><td>Deaths within 90 days of enrollment</td></tr>
-      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_IPMonitoring.html">IP Monitoring Report</a></td><td class="mono">gsm.kri</td><td class="mono">v1.8.0 · 2026-11-02</td><td>Investigational product start &amp; adherence</td></tr>
-      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_RepeatMeasurements.html">Repeat Measurements Report</a></td><td class="mono">gsm.kri</td><td class="mono">v1.9.0 · 2026-11-25</td><td>Identical repeated vital-sign values</td></tr>
-      <tr class="int"><td>5 action and QTL tracking reports</td><td class="mono">internal</td><td class="mono">2026-07-17</td><td>Open actions, linked risks, QTL status and end-of-study deviations</td></tr>
+      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_Eligibility.html">Eligibility (CTQ) Report</a></td><td>Critical-to-quality eligibility review</td><td class="mono">gsm.kri v1.4.0</td></tr>
+      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_PrematureDeaths.html">Premature Deaths Report</a></td><td>Deaths within 90 days of enrollment</td><td class="mono">gsm.kri v1.6.0</td></tr>
+      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_IPMonitoring.html">IP Monitoring Report</a></td><td>Investigational product start &amp; adherence</td><td class="mono">gsm.kri v1.8.0</td></tr>
+      <tr><td><a href="https://gilead-public.github.io/gsm.kri/examples/Example_RepeatMeasurements.html">Repeat Measurements Report</a></td><td>Identical repeated vital-sign values</td><td class="mono">gsm.kri v1.9.0</td></tr>
+      <tr class="q4"><td><a href="https://gilead-public.github.io/gsm.kri/pr/281/dev/examples/Example_SiteReport.html">Site Report, action-weighted risk score</a></td><td>Scores adjusted for open and recent actions</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/281">PR 281</a></td></tr>
+      <tr class="q4"><td><a href="https://gilead-public.github.io/gsm.dash/preview/portfolio.html">gsm.dash CTQ Oversight Dashboard</a></td><td>Portfolio and study views across 20 metrics</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.dash/pull/57">PR 57</a></td></tr>
+      <tr class="q4"><td>Eligibility Report updates</td><td>Eligibility Overview, Confirmed Ineligible, I/E eCRF</td><td><span class="chip">in review</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/398">PR 398</a></td></tr>
+      <tr class="q4"><td>AE Grading Report</td><td>Severity grading patterns by site</td><td><span class="chip">draft</span> <a class="mono-link" href="https://github.com/Gilead-Public/gsm.kri/pull/302">PR 302</a></td></tr>
     </tbody>
   </table>
-  <p class="note">Also delivered: a configurable metric Distributions workflow in <a href="https://github.com/Gilead-Public/gsm.reporting">gsm.reporting</a>. Each open-source report has a live example on the next four slides.</p>
+  <p class="note">Report names link to the live example or preview. Also new: a configurable metric Distributions workflow in <a href="https://github.com/Gilead-Public/gsm.reporting">gsm.reporting</a>.</p>
+</section>
+
+<!-- 5: releases + PRs, one panel -->
+<section class="slide" data-hue="4">
+  <p class="kicker">Behind the scenes</p>
+  <h2>Releases and pull requests</h2>
+  <p class="sub">56 open-source releases across 11 packages · 1,340 PRs merged (4.7× from Q1 to Oct–Nov) · 13 contributors</p>
+  <div class="panel">
+    <div><h3>Open-source releases by package</h3><!--CHART:releases--><svg class="chart" viewBox="0 0 660 399" role="img" aria-label="Releases in 2026 by package. gsm.kri 10, gsm.core 8, gsm.mapping 7, gsm.qtl 7, gsm.reporting 6, qcthat 5, gsm.datasim 4, workr 3, gsm.utils 3, gsm.viz 2, gsm.vizr 1, 56 releases across 11 open-source packages."><polygon points="179.0,11.0 186.8,15.5 186.8,24.5 179.0,29.0 171.2,24.5 171.2,15.5" style="fill:var(--spec-1)"/><text x="196" y="27" class="lg" >Major</text><polygon points="299.0,11.0 306.8,15.5 306.8,24.5 299.0,29.0 291.2,24.5 291.2,15.5" style="fill:var(--spec-3)"/><text x="316" y="27" class="lg" >Minor</text><polygon points="419.0,11.0 426.8,15.5 426.8,24.5 419.0,29.0 411.2,24.5 411.2,15.5" style="fill:var(--spec-4)"/><text x="436" y="27" class="lg" >Patch</text><text x="156" y="74" class="lbl" text-anchor="end">gsm.kri</text><rect x="170" y="58" width="267" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="440" y="58" width="177" height="19" rx="4" style="fill:var(--spec-4)"/><text x="628" y="74" class="val" >10</text><text x="156" y="105" class="lbl" text-anchor="end">gsm.core</text><rect x="170" y="89" width="132" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="305" y="89" width="222" height="19" rx="4" style="fill:var(--spec-4)"/><text x="538" y="105" class="val" >8</text><text x="156" y="136" class="lbl" text-anchor="end">gsm.mapping</text><rect x="170" y="120" width="87" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="260" y="120" width="222" height="19" rx="4" style="fill:var(--spec-4)"/><text x="493" y="136" class="val" >7</text><text x="156" y="167" class="lbl" text-anchor="end">gsm.qtl</text><rect x="170" y="151" width="177" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="350" y="151" width="132" height="19" rx="4" style="fill:var(--spec-4)"/><text x="493" y="167" class="val" >7</text><text x="156" y="198" class="lbl" text-anchor="end">gsm.reporting</text><rect x="170" y="182" width="267" height="19" rx="4" style="fill:var(--spec-4)"/><text x="448" y="198" class="val" >6</text><text x="156" y="229" class="lbl" text-anchor="end">qcthat</text><rect x="170" y="213" width="87" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="260" y="213" width="132" height="19" rx="4" style="fill:var(--spec-4)"/><text x="403" y="229" class="val" >5</text><text x="156" y="260" class="lbl" text-anchor="end">gsm.datasim</text><rect x="170" y="244" width="42" height="19" rx="4" style="fill:var(--spec-1)"/><rect x="215" y="244" width="87" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="305" y="244" width="42" height="19" rx="4" style="fill:var(--spec-4)"/><text x="358" y="260" class="val" >4</text><text x="156" y="291" class="lbl" text-anchor="end">workr</text><rect x="170" y="275" width="42" height="19" rx="4" style="fill:var(--spec-1)"/><rect x="215" y="275" width="42" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="260" y="275" width="42" height="19" rx="4" style="fill:var(--spec-4)"/><text x="313" y="291" class="val" >3</text><text x="156" y="322" class="lbl" text-anchor="end">gsm.utils</text><rect x="170" y="306" width="87" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="260" y="306" width="42" height="19" rx="4" style="fill:var(--spec-4)"/><text x="313" y="322" class="val" >3</text><text x="156" y="353" class="lbl" text-anchor="end">gsm.viz</text><rect x="170" y="337" width="42" height="19" rx="4" style="fill:var(--spec-3)"/><rect x="215" y="337" width="42" height="19" rx="4" style="fill:var(--spec-4)"/><text x="268" y="353" class="val" >2</text><text x="156" y="384" class="lbl" text-anchor="end">gsm.vizr</text><rect x="170" y="368" width="42" height="19" rx="4" style="fill:var(--spec-3)"/><text x="223" y="384" class="val" >1</text></svg><!--/CHART--></div>
+    <div><h3>Merged pull requests per month</h3><!--CHART:prs--><svg class="chart" viewBox="0 0 660 425" role="img" aria-label="Merged pull requests per month in 2026, from 62 in January to 265 in November; automation's share grows from September."><polygon points="59.0,11.0 66.8,15.5 66.8,24.5 59.0,29.0 51.2,24.5 51.2,15.5" style="fill:var(--spec-3)"/><text x="76" y="27" class="lg" >Merged by people</text><polygon points="299.0,11.0 306.8,15.5 306.8,24.5 299.0,29.0 291.2,24.5 291.2,15.5" style="fill:var(--spec-5)"/><text x="316" y="27" class="lg" >Merged by automation</text><line x1="50" x2="654" y1="385" y2="385" style="stroke:var(--rule)"/><text x="40" y="391" class="ax" text-anchor="end">0</text><line x1="50" x2="654" y1="275.3333333333333" y2="275.3333333333333" style="stroke:var(--rule)"/><text x="40" y="281.3333333333333" class="ax" text-anchor="end">100</text><line x1="50" x2="654" y1="165.66666666666666" y2="165.66666666666666" style="stroke:var(--rule)"/><text x="40" y="171.66666666666666" class="ax" text-anchor="end">200</text><line x1="50" x2="654" y1="56" y2="56" style="stroke:var(--rule)"/><text x="40" y="62" class="ax" text-anchor="end">300</text><rect x="58.78545454545454" y="317.00666666666666" width="37.338181818181816" height="67.99333333333334" style="fill:var(--spec-3)"/><text x="77.45454545454545" y="308.00666666666666" class="val" text-anchor="middle">62</text><text x="77.45454545454545" y="415" class="ax" text-anchor="middle">Jan</text><rect x="113.69454545454545" y="355.39" width="37.338181818181816" height="29.61" style="fill:var(--spec-3)"/><text x="132.36363636363635" y="346.39" class="val" text-anchor="middle">27</text><text x="132.36363636363635" y="415" class="ax" text-anchor="middle">Feb</text><rect x="168.60363636363635" y="313.7166666666667" width="37.338181818181816" height="71.28333333333333" style="fill:var(--spec-3)"/><rect x="168.60363636363635" y="308.23333333333335" width="37.338181818181816" height="5.483333333333333" style="fill:var(--spec-5)"/><text x="187.27272727272725" y="299.23333333333335" class="val" text-anchor="middle">70</text><text x="187.27272727272725" y="415" class="ax" text-anchor="middle">Mar</text><rect x="223.51272727272726" y="309.33" width="37.338181818181816" height="75.67" style="fill:var(--spec-3)"/><rect x="223.51272727272726" y="308.2333333333333" width="37.338181818181816" height="1.0966666666666667" style="fill:var(--spec-5)"/><text x="242.18181818181816" y="299.2333333333333" class="val" text-anchor="middle">70</text><text x="242.18181818181816" y="415" class="ax" text-anchor="middle">Apr</text><rect x="278.4218181818182" y="274.2366666666667" width="37.338181818181816" height="110.76333333333334" style="fill:var(--spec-3)"/><rect x="278.4218181818182" y="268.75333333333333" width="37.338181818181816" height="5.483333333333333" style="fill:var(--spec-5)"/><text x="297.0909090909091" y="259.75333333333333" class="val" text-anchor="middle">106</text><text x="297.0909090909091" y="415" class="ax" text-anchor="middle">May</text><rect x="333.3309090909091" y="313.7166666666667" width="37.338181818181816" height="71.28333333333333" style="fill:var(--spec-3)"/><rect x="333.3309090909091" y="298.36333333333334" width="37.338181818181816" height="15.353333333333333" style="fill:var(--spec-5)"/><text x="352" y="289.36333333333334" class="val" text-anchor="middle">79</text><text x="352" y="415" class="ax" text-anchor="middle">Jun</text><rect x="388.24" y="247.91666666666666" width="37.338181818181816" height="137.08333333333334" style="fill:var(--spec-3)"/><rect x="388.24" y="217.20999999999998" width="37.338181818181816" height="30.706666666666667" style="fill:var(--spec-5)"/><text x="406.90909090909093" y="208.20999999999998" class="val" text-anchor="middle">153</text><text x="406.90909090909093" y="415" class="ax" text-anchor="middle">Jul</text><rect x="443.14909090909094" y="314.81333333333333" width="37.338181818181816" height="70.18666666666667" style="fill:var(--spec-3)"/><rect x="443.14909090909094" y="308.23333333333335" width="37.338181818181816" height="6.58" style="fill:var(--spec-5)"/><text x="461.81818181818187" y="299.23333333333335" class="val" text-anchor="middle">70</text><text x="461.81818181818187" y="415" class="ax" text-anchor="middle">Aug</text><rect x="498.0581818181818" y="256.69" width="37.338181818181816" height="128.31" style="fill:var(--spec-3)"/><rect x="498.0581818181818" y="205.14666666666665" width="37.338181818181816" height="51.54333333333334" style="fill:var(--spec-5)"/><text x="516.7272727272727" y="196.14666666666665" class="val" text-anchor="middle">164</text><text x="516.7272727272727" y="415" class="ax" text-anchor="middle">Sep</text><rect x="552.9672727272726" y="235.85333333333332" width="37.338181818181816" height="149.14666666666668" style="fill:var(--spec-3)"/><rect x="552.9672727272726" y="134.95999999999998" width="37.338181818181816" height="100.89333333333333" style="fill:var(--spec-5)"/><text x="571.6363636363635" y="125.95999999999998" class="val" text-anchor="middle">228</text><text x="571.6363636363635" y="415" class="ax" text-anchor="middle">Oct</text><rect x="607.8763636363635" y="269.85" width="37.338181818181816" height="115.15" style="fill:var(--spec-3)"/><rect x="607.8763636363635" y="94.38333333333335" width="37.338181818181816" height="175.46666666666667" style="fill:var(--spec-5)"/><text x="626.5454545454544" y="85.38333333333335" class="val" text-anchor="middle">265</text><text x="626.5454545454544" y="415" class="ax" text-anchor="middle">Nov</text></svg><!--/CHART--></div>
+  </div>
+  <p class="source">Source: GitHub API · 2026-01-01 → 2026-12-03 · PR counts cover the 23 core gsm repositories; December is partial and not charted</p>
 </section>
 
 <!-- 7 -->
@@ -345,19 +322,6 @@
   <h2>Upcoming Q4 releases</h2>
   <p>Open pull requests, with live previews.</p>
   <div class="bighex" aria-hidden="true">Q4</div>
-</section>
-
-<!-- 13 -->
-<section class="slide" data-hue="1">
-  <p class="kicker">Upcoming Q4 releases</p>
-  <h2>In review now</h2>
-  <ul class="hexlist big" style="margin-top:20px">
-    <li><b class="lead">Action-weighted Site Risk Score:</b> adjusts each site's score for open and recent actions, with per-KRI explanations. <a href="https://github.com/Gilead-Public/gsm.kri/pull/281">gsm.kri PR 281</a> · <a href="https://gilead-public.github.io/gsm.kri/pr/281/dev/examples/Example_SiteReport.html">preview</a></li>
-    <li><b class="lead">gsm.dash CTQ Oversight Dashboard:</b> portfolio and study views across 20 metrics, now with eligibility over time and KRI flag bars. <a href="https://github.com/Gilead-Public/gsm.dash/pull/57">gsm.dash PR 57</a> · <a href="https://gilead-public.github.io/gsm.dash/preview/portfolio.html">preview</a></li>
-    <li><b class="lead">New site KRIs:</b> Site Burden, active trials per PI (<a href="https://github.com/Gilead-Public/gsm.kri/pull/386">PR 386</a>), and Enrollment Share with within-study rank flagging (<a href="https://github.com/Gilead-Public/gsm.kri/pull/387">PR 387</a>).</li>
-    <li><b class="lead">Eligibility report updates:</b> Eligibility Overview, Confirmed Ineligible and I/E eCRF views (<a href="https://github.com/Gilead-Public/gsm.kri/pull/398">PR 398</a>).</li>
-    <li><b class="lead">In draft:</b> AE severity grading KRIs and report (<a href="https://github.com/Gilead-Public/gsm.kri/pull/302">PR 302</a>); selectable AE and SAE rate denominators (<a href="https://github.com/Gilead-Public/gsm.kri/pull/399">PR 399</a>).</li>
-  </ul>
 </section>
 
 <!-- 14 -->
