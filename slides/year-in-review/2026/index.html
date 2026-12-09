@@ -93,6 +93,8 @@
   .stat .figure { font-family:var(--serif); font-size:92px; line-height:1; margin:6px 0 4px; font-variant-numeric:tabular-nums; }
   .stat .small { font-size:18px; color:var(--soft); }
   .stats.two { grid-template-columns:1fr 1fr; margin:0 0 26px; }
+  .stats.three { grid-template-columns:repeat(3,1fr); }
+  .q4n { color:var(--mark-1); font-weight:600; }
   .stats.two .figure { font-size:72px; }
 
   .cols { display:grid; grid-template-columns:900px 1fr; gap:60px; align-items:start; flex:1; min-height:0; }
@@ -200,11 +202,10 @@
 <section class="slide" data-hue="3">
   <p class="kicker">For the working group</p>
   <h2>What's new for central monitoring</h2>
-  <div class="stats">
-    <div class="stat"><div class="label">New metrics · 2026</div><div class="figure">9</div><div class="small">open source in gsm.kri</div></div>
-    <div class="stat"><div class="label">New reports · 2026</div><div class="figure">4</div><div class="small">each with a live example</div></div>
-    <div class="stat q4"><div class="label">Metrics · coming in Q4</div><div class="figure">4</div><div class="small">in review or draft</div></div>
-    <div class="stat q4"><div class="label">Reports · coming in Q4</div><div class="figure">4</div><div class="small">including the gsm.dash dashboard</div></div>
+  <div class="stats three">
+    <div class="stat"><div class="label">Metrics</div><div class="figure">13</div><div class="small">9 released in 2026 · <span class="q4n">4 coming in Q4</span></div></div>
+    <div class="stat"><div class="label">Reports</div><div class="figure">8</div><div class="small">4 released in 2026 · <span class="q4n">4 coming in Q4</span></div></div>
+    <div class="stat"><div class="label">Open-source releases</div><div class="figure">56</div><div class="small">11 packages · 1,340 PRs merged</div></div>
   </div>
   <ul class="hexlist">
     <li><b class="lead">New metrics:</b> Premature Death (90 days), IP Non-Starter, Treatment Discontinuation v2, and six Repeat-Measure data-integrity KRIs for vital signs.</li>
