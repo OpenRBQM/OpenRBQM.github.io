@@ -170,6 +170,8 @@
   .talks { display:grid; grid-template-columns:1fr 1fr; gap:28px 48px; margin-bottom:34px; }
   .talk { position:relative; background:var(--card); border:1px solid var(--rule); border-left:6px solid var(--hue); border-radius:10px; padding:18px 24px; }
   .talk .kind { font-family:var(--mono); font-size:15px; letter-spacing:.14em; color:var(--soft); }
+  .talk .badge { display:inline-flex; align-items:center; gap:6px; margin-left:10px; padding:2px 10px; border-radius:99px; background:color-mix(in srgb, var(--spec-1) 18%, transparent); color:var(--mark-1); letter-spacing:.08em; text-transform:uppercase; font-weight:600; }
+  .talk .badge::before { content:""; width:10px; height:11px; clip-path:var(--hex-clip); background:conic-gradient(from 210deg, var(--spec-0), var(--spec-1), var(--spec-2), var(--spec-3), var(--spec-4), var(--spec-5), var(--spec-6), var(--spec-0)); }
   .talk .t { font-family:var(--serif); font-size:36px; line-height:1.12; margin:6px 0 8px; }
   .talk .who { font-size:21px; color:var(--soft); }
 
@@ -352,6 +354,7 @@
   <h3 style="margin-top:18px">PHUSE US Connect</h3>
   <div class="talks">
     <div class="talk"><div class="kind">TALK</div><div class="t">{gsm} Operations: Implementing an Open Central Monitoring Framework</div><div class="who">Jeremy Wildfire, Spencer Childress, Jenn Krohn</div></div>
+    <div class="talk award"><div class="kind">TALK <span class="badge">Best in stream</span></div><div class="t"><a href="https://github.com/Gilead-Public/workr/blob/dev/slides/index.qmd">{workr}: a very simple R data pipeline</a></div><div class="who">Zelos Zhu, Jeremy Wildfire · <a href="https://gilead-public.github.io/workr/articles/Overview.html">companion article</a></div></div>
   </div>
   <h3>R/Pharma</h3>
   <div class="talks">
