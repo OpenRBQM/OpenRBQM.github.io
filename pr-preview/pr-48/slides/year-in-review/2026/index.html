@@ -94,6 +94,13 @@
   .stat .small { font-size:18px; color:var(--soft); }
   .stats.two { grid-template-columns:1fr 1fr; margin:0 0 26px; }
   .stats.three { grid-template-columns:repeat(3,1fr); }
+  .stats.four { grid-template-columns:repeat(4,1fr); }
+  .stats.four { gap:20px; }
+  .stats.four .stat { padding-left:20px; padding-right:16px; }
+  .stats.four .small { font-size:17px; white-space:nowrap; }
+  .slide:has(.stats.four) { padding-top:56px; }
+  .slide:has(.stats.four) h2 { font-size:58px; margin-bottom:18px; }
+  .slide:has(.stats.four) ul.hexlist > li { font-size:24px; margin-bottom:10px; }
   .q4n { color:var(--mark-1); font-weight:600; }
   .stats.two .figure { font-size:72px; }
 
@@ -249,16 +256,18 @@
 <section class="slide" data-hue="3">
   <p class="kicker">For the working group</p>
   <h2>What's new for central monitoring</h2>
-  <div class="stats three">
+  <div class="stats four">
     <div class="stat"><div class="label">Metrics</div><div class="figure">28</div><div class="small">9 released · <span class="q4n">4 in Q4</span> · <span class="commn">15 community</span></div></div>
     <div class="stat"><div class="label">Reports</div><div class="figure">10</div><div class="small">4 released · <span class="q4n">4 in Q4</span> · <span class="commn">2 community</span></div></div>
-    <div class="stat"><div class="label">Open-source releases</div><div class="figure">61</div><div class="small">56 · <span class="commn">5 community</span> · 1,340 PRs merged</div></div>
+    <div class="stat"><div class="label">Open-source releases</div><div class="figure">61</div><div class="small">56 gsm · <span class="commn">5 community</span> · 1,340 PRs</div></div>
+    <div class="stat"><div class="label">Presentations</div><div class="figure">6</div><div class="small"><span class="q4n">2 best in stream</span> · <span class="commn">1 community</span></div></div>
   </div>
   <ul class="hexlist">
     <li><b class="lead">New metrics:</b> Premature Death (90 days), IP Non-Starter, Treatment Discontinuation v2, and six Repeat-Measure data-integrity KRIs for vital signs.</li>
     <li><b class="lead">New reports:</b> Eligibility (CTQ), Premature Deaths, IP Monitoring and Repeat Measurements, each with a live example you can open.</li>
     <li><b class="lead">Coming in Q4:</b> an action-weighted Site Risk Score, the gsm.dash CTQ Oversight Dashboard, Site Burden and Enrollment Share KRIs, and AE severity grading.</li>
     <li class="comm"><b class="lead">Community collaboration:</b> the <a href="https://github.com/IMPALA-Consortium">IMPALA Consortium</a> built 15 metrics and 2 reports on the gsm framework this year, in gsm.studykri, gsm.ctas and gsm.timez.</li>
+    <li><b class="lead">Presentations:</b> 6 talks at PHUSE US Connect, a PHUSE Single Day Event, PHUSE EU Connect and R/Pharma, two of them best in stream.</li>
   </ul>
   <p class="source">Source: GitHub · 2026-01-01 → 2026-12-03 · Q4 items are open pull requests as of 2026-12-09 · community = IMPALA Consortium gsm.* packages</p>
 </section>
