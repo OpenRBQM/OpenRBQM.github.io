@@ -63,489 +63,6 @@
     "text": "Releases Q1 2025\n\ngsm.simaerep v0.0.2 — 2025-03-21 — switch to gsm.core, gsm.mapping, gsm.kri, gsm.reporting\ngsm.simaerep v0.0.1 — 2025-01-20\ngsm.viz v2.2.0 — 2025-03-06 — v2.2.0 is the first open-source release of this repo 🎉 The package has been renamed gsm.viz from rbm-viz to align with other packages in the OpenRBQM universe.\ngsm.viz v2.1.0 — 2025-03-04 — v2.1.0 extends the click event functionality with a new custom event named riskSignalSelected.\ngsm.app v2.4.0 — 2025-03-26 — We continue to evolve the app layout toward better usability!\ngsm.qc v1.0.0 — 2025-03-17 — We are excited to announce the first major release of the gsm.qc package, which contains the testing suite\ngsm.core v1.0.0 — 2025-03-14 — We are excited to announce the first major release of the gsm.core package, which serves as the backbone of the GSM pipeline.\ngsm.mapping v1.0.0 — 2025-03-14 — We are excited to announce the first major release of the gsm.mapping package, which contains essential mapping-specific functions and workflows for the GSM (Good Statistical Modeling) pipeline.\ngsm.kri v1.0.0 — 2025-03-14 — We are happy to announce the first major release of the gsm.kri package, which houses the metric and module workflows, as well as all visualization functions and widgets for the GSM pipeline.\ngsm.reporting v1.0.0 — 2025-03-14 — We are pleased to introduce the first major release of the gsm.reporting package, which powers the GSM reporting data model and orchestrates the workflows for generating reports within the GSM pipeline.\ngsm.viz v2.2.0 — 2025-03-06 — v2.2.0 is the first open-source release of this repo 🎉 The package has been renamed gsm.viz from rbm-viz to align with other packages in the OpenRBQM universe.\ngsm.viz v2.1.0 — 2025-03-04 — v2.1.0 extends the click event functionality with a new custom event named riskSignalSelected.\ngsm.qc v0.0.1 — 2025-02-26 — Initial release of qualification package for testing gsm packages.\ngsm.mapping v0.0.2 — 2025-02-05 — This second release ensures that only the mapping-related functions, workflows, widgets and documentation from {gsm} to {gsm.mapping}.\ngsm.kri v0.0.1 — 2025-02-05 — This initial release migrates the KRI-specific functions, workflows, widgets and documentation from {gsm} to {gsm.kri}.\ngsm.reporting v0.0.1 — 2025-02-05 — First release of {gsm.reporting}, which migrates the functions, workflows, documentation and vignette to produce the reporting data model for gsm reports\ngsm.app v2.3.0 — 2025-01-29 — Apps now feature site-level domain details!\ngsm.mapping v0.0.1 — 2025-01-02 — Does a release need to be made to grab the package?"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "OpenRBQM",
-    "section": "",
-    "text": "OpenRBQM: Pre-Competitive Collaboration on Open-Source Software for RBQM"
-  },
-  {
-    "objectID": "index.html#explore",
-    "href": "index.html#explore",
-    "title": "OpenRBQM",
-    "section": "Explore",
-    "text": "Explore\n\n\n\n\n📦 Packages\nThe OpenRBQM ecosystem of open-source R packages.\nExplore →\n\n\n\n\n\n\n🗂️ Vignettes\nPackage vignettes and documentation.\nView →\n\n\n\n\n\n\n📰 Outreach\nPublications, presentations, and project updates.\nRead →\n\n\n\n\n\n\n💬 News\nRelease notes for OpenRBQM packages, grouped by quarter.\nView →\n\n\n\n\n\n\n❓ Getting Started\nGet started, find answers, and learn how to contribute.\nGet started →\n\n\n\n\n\n\n👥 Tech Team Meetings\nSlides and notes from OpenRBQM tech team meetings.\nBrowse →"
-  },
-  {
-    "objectID": "index.html#problem-statement",
-    "href": "index.html#problem-statement",
-    "title": "OpenRBQM",
-    "section": "Problem Statement",
-    "text": "Problem Statement\nRisk-based quality management (RBQM) is a regulatory-recommended approach to detect and effectively manage risk in a clinical trial. While there is a significant body of literature describing RBQM implementation and best practices (1, 2), there are few publicly available open-source tools for RBQM available. Instead, commercial tools and custom company-specific RBQM implementations currently serve as the industry standard for RBQM implementation."
-  },
-  {
-    "objectID": "packages.html",
-    "href": "packages.html",
-    "title": "Packages",
-    "section": "",
-    "text": "The OpenRBQM framework is designed to provide a robust and flexible solution for risk-based quality management. It includes a variety of packages that help streamline processes and ensure compliance with industry standards."
-  },
-  {
-    "objectID": "packages.html#package-lineage",
-    "href": "packages.html#package-lineage",
-    "title": "Packages",
-    "section": "Package lineage",
-    "text": "Package lineage\n\n\n\n\n\n\nflowchart TD\n    gsm[\"&lt;b&gt;gsm&lt;/b&gt;&lt;br/&gt;&lt;i&gt;deprecated Mar 2025&lt;/i&gt;\"]:::deprecated\n    gsm --&gt; core[\"&lt;b&gt;gsm.core&lt;/b&gt;&lt;br/&gt;analytics engine\"]\n    gsm --&gt; workr[\"&lt;b&gt;workr&lt;/b&gt;&lt;br/&gt;workflow runtime\"]\n    gsm --&gt; mapping[\"&lt;b&gt;gsm.mapping&lt;/b&gt;&lt;br/&gt;data transformation\"]\n    gsm --&gt; kri[\"&lt;b&gt;gsm.kri&lt;/b&gt;&lt;br/&gt;metrics &amp; visualization\"]\n    gsm --&gt; reporting[\"&lt;b&gt;gsm.reporting&lt;/b&gt;&lt;br/&gt;reporting data model\"]\n\n    classDef deprecated fill:#dc3545,stroke:#a71d2a,color:#fff;"
-  },
-  {
-    "objectID": "packages.html#how-the-packages-fit-together",
-    "href": "packages.html#how-the-packages-fit-together",
-    "title": "Packages",
-    "section": "How the packages fit together",
-    "text": "How the packages fit together\nTogether the successor packages form a pipeline that turns raw clinical data into monitoring reports. {workr} executes the YAML-defined workflows that drive each step, and {gsm.core} provides the analytics used to construct and evaluate the metrics.\n\n\n\n\n\n\nflowchart LR\n    raw[(\"Raw / source&lt;br/&gt;datasets\")] --&gt; mapping[\"gsm.mapping&lt;br/&gt;&lt;i&gt;map to domains&lt;/i&gt;\"]\n    mapping --&gt; kri[\"gsm.kri&lt;br/&gt;&lt;i&gt;generate & visualize metrics&lt;/i&gt;\"]\n    kri --&gt; reporting[\"gsm.reporting&lt;br/&gt;&lt;i&gt;reporting data model&lt;/i&gt;\"]\n    reporting --&gt; reports[[\"Reports\"]]\n\n    core[\"gsm.core&lt;br/&gt;&lt;i&gt;analytics engine&lt;/i&gt;\"] -. \"metric analytics\" .-&gt; kri\n    workr[\"workr&lt;br/&gt;&lt;i&gt;workflow runtime&lt;/i&gt;\"] -. \"executes workflows\" .-&gt; mapping\n    workr -.-&gt; kri\n    workr -.-&gt; reporting\n\n    classDef runtime fill:#0d6efd,stroke:#0a58ca,color:#fff;\n    class workr,core runtime;"
-  },
-  {
-    "objectID": "packages.html#package-roles",
-    "href": "packages.html#package-roles",
-    "title": "Packages",
-    "section": "Package roles",
-    "text": "Package roles\n\n\n\n\n\n\n\nPackage\nRole\n\n\n\n\n{gsm.core}\nAnalytics functionality used to construct and evaluate metrics.\n\n\n{workr}\nWorkflow runtime that executes YAML-defined steps and workflows.\n\n\n{gsm.mapping}\nWorkflows that transform raw/source datasets into the appropriate domains.\n\n\n{gsm.kri}\nWorkflows to generate metrics, plus functionality to visualize and report on them.\n\n\n{gsm.reporting}\nWorkflows to build the reporting data model needed to generate reports."
-  },
-  {
-    "objectID": "packages.html#core-packages",
-    "href": "packages.html#core-packages",
-    "title": "Packages",
-    "section": "Core Packages",
-    "text": "Core Packages\n\n\n\n\ngsm.core\nMoved to Gilead-Public/gsm.core — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.core\nThe Good Statistical Monitoring or ‘gsm’ suite of R packages provides a framework for statistical data monitoring. ‘gsm.core’ provides the analytics framework for constructing metrics, and the utility functions to run workflows.\nWebsite\n\n\n\n\n\n\nworkr\nSimple Workflows in R\nWebsite\n\n\n\n\n\n\ngsm.mapping\nMoved to Gilead-Public/gsm.mapping — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.mapping\nData mapping framework for {gsm}\nWebsite\n\n\n\n\n\n\ngsm.kri\nMoved to Gilead-Public/gsm.kri — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.kri\nProvides workflows to generate metrics and functionality to visualize and report on these metrics.\nWebsite\n\n\n\n\n\n\ngsm.reporting\nMoved to Gilead-Public/gsm.reporting — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.reporting\nProvides workflows to generate the reporting data model needed to generate reports.\nWebsite"
-  },
-  {
-    "objectID": "packages.html#extensions-and-data",
-    "href": "packages.html#extensions-and-data",
-    "title": "Packages",
-    "section": "Extensions and Data",
-    "text": "Extensions and Data\n\n\n\n\ngsm.qtl\nNo Description Provided\nWebsite\n\n\n\n\n\n\ngsm.viz\nweb-based data viz for risk-based monitoring\nWebsite\n\n\n\n\n\n\nclindata\nSynthetic Data for testing and development\nWebsite\n\n\n\n\n\n\ngsm.datasim\nGenerates synthetic test data for the RBQM of Clinical Trials based on several parameters.\nWebsite\n\n\n\n\n\n\ngsm.timez\nGSM extension for longitudinal site monitoring; applies funnel plot scoring across sequential months to detect sites with unusual cumulative event trajectories.\nWebsite\n\n\n\n\n\n\ngsm.studykri\nBootstraps study-level KRI confidence intervals to compare a study’s KRIs against a fixed expectation or against one or more reference studies.\nWebsite\n\n\n\n\n\n\ngsm.simaerep\ngsm extension to use simaerep\nWebsite\n\n\n\n\n\n\ngsm.simaerep.viz\nJavaScript visualization library for simaerep clinical trial monitoring data, used as an htmlwidget dependency by gsm.simaerep."
-  },
-  {
-    "objectID": "packages.html#apps-and-plugins",
-    "href": "packages.html#apps-and-plugins",
-    "title": "Packages",
-    "section": "Apps and Plugins",
-    "text": "Apps and Plugins\n\n\n\n\ngsm.app\nNo Description Provided\nWebsite\n\n\n\n\n\n\ngsm.digitpref\nNo Description Provided\nWebsite\n\n\n\n\n\n\ngsm.ae\nAdverse Events Plugin\nWebsite\n\n\n\n\n\n\ngsm.query\nQuery Data Plugin\nWebsite\n\n\n\n\n\n\ngsm.pd\nProtocol Deviations gsm Plugin\nWebsite"
-  },
-  {
-    "objectID": "packages.html#quality",
-    "href": "packages.html#quality",
-    "title": "Packages",
-    "section": "Quality",
-    "text": "Quality\n\n\n\n\nqcthat\nA quality control framework for R packages used in Clinical Trials\nWebsite\n\n\n\n\n\n\ngsm.qc\nQuality Control Tests and documentation for the {gsm} suite of R packages\nWebsite\n\n\n\n\n\n\ngsm.utils\nTools to make an OpenRBQM developer’s life easier\nWebsite"
-  },
-  {
-    "objectID": "packages.html#additional-packages",
-    "href": "packages.html#additional-packages",
-    "title": "Packages",
-    "section": "Additional Packages",
-    "text": "Additional Packages\n\n\n\n\ngh.dash\nDashboards for tracking GitHub releases and milestones\nWebsite\n\n\n\n\n\n\nopen.gismo\nopen.gismo is an end-to-end platform for running workflows in R using the {workr} package on GitHub\nWebsite\n\n\n\n\n\n\ngsm.guide\nNo Description Provided\nWebsite"
-  },
-  {
-    "objectID": "packages.html#deprecated",
-    "href": "packages.html#deprecated",
-    "title": "Packages",
-    "section": "Deprecated",
-    "text": "Deprecated\n\n\n\n\ngsm\nGood Statistical Monitoring R Package\nWebsite"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#anyone-new",
-    "href": "slides/tech_team/tech_team-202502.html#anyone-new",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "Anyone new?",
-    "text": "Anyone new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm",
-    "href": "slides/tech_team/tech_team-202502.html#gsm",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm",
-    "text": "gsm\nGilead-BioStats/gsm\n\nSplitting into multiple packages.\nSee {openrbqm} on next slide."
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#openrbqm",
-    "href": "slides/tech_team/tech_team-202502.html#openrbqm",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "openrbqm",
-    "text": "openrbqm\nOpenRBQM/openrbqm\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm.simaerep",
-    "href": "slides/tech_team/tech_team-202502.html#gsm.simaerep",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm.simaerep",
-    "text": "gsm.simaerep\nIMPALA-Consortium/gsm.simaerep\n\nBjörn Koneswarakantha @ Roche"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm.app",
-    "href": "slides/tech_team/tech_team-202502.html#gsm.app",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm.app",
-    "text": "gsm.app\nGilead-BioStats/gsm.app\n\nSample app\nSplitting plugins off into packages\n\nSee upcoming slides"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm.digitpref",
-    "href": "slides/tech_team/tech_team-202502.html#gsm.digitpref",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm.digitpref",
-    "text": "gsm.digitpref\nOpenRBQM/gsm.digitpref"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm.digitpref-cont",
-    "href": "slides/tech_team/tech_team-202502.html#gsm.digitpref-cont",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm.digitpref (cont)",
-    "text": "gsm.digitpref (cont)\nOpenRBQM/gsm.digitpref\n\nStatistical analysis coming soon via Łukasz Pietrych"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm.ae",
-    "href": "slides/tech_team/tech_team-202502.html#gsm.ae",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm.ae",
-    "text": "gsm.ae\nOpenRBQM/gsm.ae\n\nSplitting off Adverse Events module from {gsm.app}"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202502.html#gsm.query",
-    "href": "slides/tech_team/tech_team-202502.html#gsm.query",
-    "title": "Tech Team Meeting: 2025-02",
-    "section": "gsm.query",
-    "text": "gsm.query\nOpenRBQM/gsm.query\n\nPlaceholder for shiny modules/plugin for query data."
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202409.html#anyone-new",
-    "href": "slides/tech_team/tech_team-202409.html#anyone-new",
-    "title": "Tech Team Meeting: 2024-09",
-    "section": "Anyone new?",
-    "text": "Anyone new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202409.html#digit-preferences-module",
-    "href": "slides/tech_team/tech_team-202409.html#digit-preferences-module",
-    "title": "Tech Team Meeting: 2024-09",
-    "section": "Digit Preferences Module",
-    "text": "Digit Preferences Module\n\nGitHub Discussion\n{gsm.digitpref} repo\n(discuss)\n\nWho wants to contribute?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202409.html#csm-brainstorm",
-    "href": "slides/tech_team/tech_team-202409.html#csm-brainstorm",
-    "title": "Tech Team Meeting: 2024-09",
-    "section": "CSM Brainstorm",
-    "text": "CSM Brainstorm\n\nGitHub Discussion\n\nNew comment by Lawrence!\n\n(discuss clustering or push to October)"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#anyone-new",
-    "href": "slides/tech_team/tech_team-template.html#anyone-new",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "Anyone new?",
-    "text": "Anyone new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#gsm",
-    "href": "slides/tech_team/tech_team-template.html#gsm",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "gsm",
-    "text": "gsm\nGilead-BioStats/gsm\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#openrbqm",
-    "href": "slides/tech_team/tech_team-template.html#openrbqm",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "openrbqm",
-    "text": "openrbqm\nOpenRBQM/openrbqm\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#gsm.app",
-    "href": "slides/tech_team/tech_team-template.html#gsm.app",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "gsm.app",
-    "text": "gsm.app\nGilead-BioStats/gsm.app\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#gsm.digitpref",
-    "href": "slides/tech_team/tech_team-template.html#gsm.digitpref",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "gsm.digitpref",
-    "text": "gsm.digitpref\nOpenRBQM/gsm.digitpref\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#gsm.ae",
-    "href": "slides/tech_team/tech_team-template.html#gsm.ae",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "gsm.ae",
-    "text": "gsm.ae\nOpenRBQM/gsm.ae\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-template.html#gsm.query",
-    "href": "slides/tech_team/tech_team-template.html#gsm.query",
-    "title": "Tech Team Meeting: 2025-MM",
-    "section": "gsm.query",
-    "text": "gsm.query\nOpenRBQM/gsm.query\n\nWhat’s new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202410.html#anyone-new",
-    "href": "slides/tech_team/tech_team-202410.html#anyone-new",
-    "title": "Tech Team Meeting: 2024-10",
-    "section": "Anyone new?",
-    "text": "Anyone new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202410.html#digit-preferences-module",
-    "href": "slides/tech_team/tech_team-202410.html#digit-preferences-module",
-    "title": "Tech Team Meeting: 2024-10",
-    "section": "Digit Preferences Module",
-    "text": "Digit Preferences Module\n\n{gsm.digitpref} has 2 functions!\n\nsplitByPlace(): Split a vector into a table of place values\nstackedDigitChart(): Plot digit distribution by group\nNext: The bridge between those two.\nLater: Shiny module."
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202410.html#clustering",
-    "href": "slides/tech_team/tech_team-202410.html#clustering",
-    "title": "Tech Team Meeting: 2024-10",
-    "section": "Clustering",
-    "text": "Clustering\nAny progress?"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#executive-summary",
-    "href": "slides/year-in-review/year-in-review-2026.html#executive-summary",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Executive Summary",
-    "text": "Executive Summary\n\n\n92\nOfficial releases\nacross 20 packages\n\n\n1,578\nPRs opened\n1,340 merged\n\n\n10\nNew metrics\n20 site / country / subject workflows\n\n\n9\nNew reports\n4 open source · 5 internal\n\n\n\n\nSteady delivery: 92 releases (5 major, 43 minor, 44 patch); 56 shipped as open source.\nAccelerating pace: merged PRs grew from ~53/month in Q1 to ~247/month in Oct–Nov (4.7×); human-authored merges up 2.3× (~51 → ~121/month).\nExpanded risk coverage: Premature Death, IP Non-Starter, Treatment Discontinuation v2, six Repeat-Measure data-integrity KRIs, and a composite Site Risk Score.\nNew reporting: 4 open-source gsm.kri reports (Eligibility, Premature Deaths, IP Monitoring, Repeat Measurements) plus 5 internal action and QTL tracking reports.\nOpen-source move: gsm.core, gsm.kri, gsm.mapping and gsm.reporting moved to Gilead-Public (Sep 2026); the broader ecosystem totals 101 releases and 1,748 PRs.\n\n\nSource: GitHub API · 2026-01-01 → 2026-12-03 · Core gsm suite = 23 repositories"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#releases-92-official-releases-in-2026",
-    "href": "slides/year-in-review/year-in-review-2026.html#releases-92-official-releases-in-2026",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Releases — 92 official releases in 2026",
-    "text": "Releases — 92 official releases in 2026\n5 major · 43 minor · 44 patch · 56 open source · 20 of 23 core repositories released\n\n\n\n\n\n\ngsm.kri: 10 releases (v1.9.0 latest)\ngsm.core: 8 releases (v1.4.0)\ngsm.mapping: 7 releases (v1.3.0)\ngsm.qtl: 7 releases (v1.4.0)\ngsm.reporting: 6 releases (v1.1.9)\n\n\nInternal packages are grouped into one bar. PR-preview and data-snapshot tags (22) are excluded.\n\nSource: GitHub API · 2026-01-01 → 2026-12-03 · Core gsm suite = 23 repositories"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#pull-requests-1578-opened-1340-merged",
-    "href": "slides/year-in-review/year-in-review-2026.html#pull-requests-1578-opened-1340-merged",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Pull Requests — 1,578 opened · 1,340 merged",
-    "text": "Pull Requests — 1,578 opened · 1,340 merged\n961 merged by people · 379 by automation · 13 active contributors\n\n\n\n\n\n\n~53\nmerged / month\nQ1 (Jan–Mar)\n\n\n~247\nmerged / month\nOct–Nov\n\n\n\n\n4.7× overall PR throughput, start vs. end of year.\n2.3× human-authored merges (~51 → ~121/month).\nAutomation bots and dependabot absorbed routine updates.\n\n\nDecember is partial (through Dec 3) and not charted.\n\nSource: GitHub API · 2026-01-01 → 2026-12-03 · Core gsm suite = 23 repositories"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#new-metrics-10-metrics-shipped-in-2026",
-    "href": "slides/year-in-review/year-in-review-2026.html#new-metrics-10-metrics-shipped-in-2026",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "New Metrics — 10 metrics shipped in 2026",
-    "text": "New Metrics — 10 metrics shipped in 2026\n20 new metric workflows; the gsm.kri metric library grew from 29 → 48 workflows\n\n\n\n\n\n\n\n\n\n\nMetric\nAbbrev.\nLevel(s)\nPackage\nReleased\n\n\n\n\nPremature Death Rate (90 days)\nDTH90\nSite, Country, Subject\ngsm.kri\nv1.5.0 (2026-04-17)\n\n\nIP Non-Starter Rate\nIPNS\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nPremature Treatment Discontinuation Rate (v2)\nPTDC\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nRepeat Measure – Weight\nRMW\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nRepeat Measure – Heart Rate\nRMHR\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nRepeat Measure – Systolic BP\nRMSBP\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nRepeat Measure – Diastolic BP\nRMDBP\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nRepeat Measure – Respiratory Rate\nRMRR\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nRepeat Measure – Temperature\nRMT\nSite, Country\ngsm.kri\nv1.8.0 (2026-11-02)\n\n\nSite Risk Score (composite)\nSRS\nSite\ninternal\nv1.0.0 (2026-07-29)\n\n\n\nThe Premature Death subject-level workflow followed in gsm.kri v1.6.0 (2026-07-17). See the Site Risk Score article for the open-source scoring approach."
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#new-reports-9-reports-shipped-in-2026",
-    "href": "slides/year-in-review/year-in-review-2026.html#new-reports-9-reports-shipped-in-2026",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "New Reports — 9 reports shipped in 2026",
-    "text": "New Reports — 9 reports shipped in 2026\nRisk-signal reporting in gsm.kri, plus internal action and QTL tracking\n\n\n\nReport\nPackage\nReleased\nFocus\n\n\n\n\nEligibility (CTQ) Report\ngsm.kri\nv1.4.0 (2026-01-12)\nCritical-to-quality eligibility review\n\n\nPremature Deaths Report\ngsm.kri\nv1.6.0 (2026-07-17)\nDeaths within 90 days of enrollment\n\n\nIP Monitoring Report\ngsm.kri\nv1.8.0 (2026-11-02)\nInvestigational product start & adherence\n\n\nRepeat Measurements Report\ngsm.kri\nv1.9.0 (2026-11-25)\nIdentical repeated vital-sign values\n\n\n5 action and QTL tracking reports\ninternal\n2026-07-17\nOpen actions, risks with linked actions, QTL status and end-of-study QTL deviations\n\n\n\nAlso delivered: a configurable metric Distributions workflow in gsm.reporting. Each open-source report has a live example: see the next four slides."
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#eligibility-ctq-report-gsm.kri-v1.4.0",
-    "href": "slides/year-in-review/year-in-review-2026.html#eligibility-ctq-report-gsm.kri-v1.4.0",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Eligibility (CTQ) Report gsm.kri v1.4.0",
-    "text": "Eligibility (CTQ) Report gsm.kri v1.4.0\n\n\n\n\nCritical-to-quality eligibility review: who may be ineligible, at which sites, and why. · Open the example report →"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#premature-deaths-report-gsm.kri-v1.6.0",
-    "href": "slides/year-in-review/year-in-review-2026.html#premature-deaths-report-gsm.kri-v1.6.0",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Premature Deaths Report gsm.kri v1.6.0",
-    "text": "Premature Deaths Report gsm.kri v1.6.0\n\n\n\n\nDeaths within 90 days of enrollment, by site and country, with the participants behind each flag. · Open the example report →"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#ip-monitoring-report-gsm.kri-v1.8.0",
-    "href": "slides/year-in-review/year-in-review-2026.html#ip-monitoring-report-gsm.kri-v1.8.0",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "IP Monitoring Report gsm.kri v1.8.0",
-    "text": "IP Monitoring Report gsm.kri v1.8.0\n\n\n\n\nInvestigational product start and adherence: IP non-starters and premature treatment discontinuation. · Open the example report →"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#repeat-measurements-report-gsm.kri-v1.9.0",
-    "href": "slides/year-in-review/year-in-review-2026.html#repeat-measurements-report-gsm.kri-v1.9.0",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Repeat Measurements Report gsm.kri v1.9.0",
-    "text": "Repeat Measurements Report gsm.kri v1.9.0\n\n\n\n\nIdentical repeated vital-sign values, a data-integrity signal, by participant and measure. · Open the example report →"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#in-review-now",
-    "href": "slides/year-in-review/year-in-review-2026.html#in-review-now",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "In review now",
-    "text": "In review now\n\n\nAction-weighted Site Risk Score: adjusts each site’s score for open and recent actions, with per-KRI explanations. gsm.kri PR 281 · preview\ngsm.dash CTQ Oversight Dashboard: portfolio and study views across 20 metrics, now with eligibility over time and KRI flag bars. gsm.dash PR 57 · preview\nNew site KRIs: Site Burden, active trials per PI (PR 386) and Enrollment Share with within-study rank flagging (PR 387).\nEligibility report updates: Eligibility Overview, Confirmed Ineligible and I/E eCRF views (PR 398).\nIn draft: AE severity grading KRIs and report (PR 302); selectable AE and SAE rate denominators (PR 399)."
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#preview-action-weighted-site-risk-score-in-review",
-    "href": "slides/year-in-review/year-in-review-2026.html#preview-action-weighted-site-risk-score-in-review",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Preview: Action-weighted Site Risk Score in review",
-    "text": "Preview: Action-weighted Site Risk Score in review\n\n\n\n\nOriginal and action-adjusted scores side by side, with recent actions highlighted. · Open the preview → · PR 281"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#preview-gsm.dash-ctq-oversight-dashboard-in-review",
-    "href": "slides/year-in-review/year-in-review-2026.html#preview-gsm.dash-ctq-oversight-dashboard-in-review",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Preview: gsm.dash CTQ Oversight Dashboard in review",
-    "text": "Preview: gsm.dash CTQ Oversight Dashboard in review\n\n\n\n\nOne portfolio table across studies and metrics, simulated data. · Open the preview → · PR 57"
-  },
-  {
-    "objectID": "slides/year-in-review/year-in-review-2026.html#presentations",
-    "href": "slides/year-in-review/year-in-review-2026.html#presentations",
-    "title": "GSM / RBQM — 2026 Year in Review",
-    "section": "Presentations",
-    "text": "Presentations\nPHUSE US Connect\n\nTALK {gsm} Operations: Implementing an Open Central Monitoring Framework Jeremy Wildfire, Spencer Childress, Jenn Krohn\n\nR/Pharma\n\n\nKEYNOTE Building open-source clinical trial tools with agentic AI Jeremy Wildfire\n\n\nTALK Audit-Ready R Package Qualification with {qcthat} Natalia Andriychuk, Jon Harmon"
-  },
-  {
-    "objectID": "outreach.html",
-    "href": "outreach.html",
-    "title": "Outreach",
-    "section": "",
-    "text": "Good Statistical Monitoring: A Flexible Open-Source Tool to Detect Risks in Clinical Trials. - Wu, G., Childress, S., Wang, Z., Roumaya, M., Stern, C. M., Dickens, C., & Wildfire, J. (2024). Therapeutic Innovation & Regulatory Science, 1-7.\nAssessing the performance of methods for central statistical monitoring of a binary or continuous outcome in multi-center trials: A simulation study. Ge, L., Wang, Z., Liu, C. C., Childress, S., Wildfire, J., & Wu, G. (2024). Contemporary Clinical Trials, 107580."
-  },
-  {
-    "objectID": "outreach.html#section",
-    "href": "outreach.html#section",
-    "title": "Outreach",
-    "section": "2026",
-    "text": "2026\n\nGSM / RBQM — 2026 Year in Review. End-of-year readout: releases, pull requests, new metrics, new reports and live examples. December 2026. Slides"
-  },
-  {
-    "objectID": "outreach.html#section-1",
-    "href": "outreach.html#section-1",
-    "title": "Outreach",
-    "section": "2025",
-    "text": "2025\n\nOpenRBQM Extended: Endpoint Monitoring, Root-cause Analysis, and Workflows. Childress, S. Wildfire, J. Presented at Phuse US Connect, Orlando, Fla. March 2025.\nRBQM Workshop - Building Open-Source Tools paired with Central Monitoring Best Practice. Wildfire, J. Presented at Phuse US Connect, Orlando, Fla. March 2025. Website\n{gsm.app}: Extensible Clinical Trial Monitoring Apps. Harmon, J. Wildfire J. Submitted for presentation at Shiny Conf, Virtual. April 2025.\nIntro to {gsm.aesimrep} (title TBD). Koneswarakantha, B. Submitted for presentation at SCDM EMEA, Brussels, Belgium. April 2025.\nCollaborative Industry Open Source Solutions for Clinical Trial Quality Management. Koneswarakantha, B. Submitted for presentation at Phuse CSS, Utrecht, the Netherlands. May 2025.\nIntroducing {grail} an OpenRBQM R package for actioning RBQM Risk Signals. Maxwell, L. Submitted for presentation at UseR in Durham, NC. May 2025.\nTitle: Enhancing Risk Signal and Action Management with ML Prediction and AI-Driven Generation in Risk-Based Monitoring of Clinical Trial Data. Wang, Z. Submitted for presentation at JSM in Nashville, Tennessee. August 2025."
-  },
-  {
-    "objectID": "outreach.html#section-2",
-    "href": "outreach.html#section-2",
-    "title": "Outreach",
-    "section": "2024",
-    "text": "2024\n\nGood Statistical Monitoring {gsm}: An R Package for Risk-Based Monitoring and Clinical Trial Analytics. Wildfire, J. Roumaya, M. Presented at Phuse Connect in Washington DC. March, 2024.\nLeveraging GitHub Actions and Continuous Integration in R Package Qualification. Roumaya, M. Stackhouse, M. Wildfire J. Presented at Phuse Connect in Washington DC. March, 2024.\nOpen-Source RBQM Software Development. Wildfire, J. Wu, G. Presented at BBSW, San Francisco, Ca. October 2024."
-  },
-  {
-    "objectID": "outreach.html#section-3",
-    "href": "outreach.html#section-3",
-    "title": "Outreach",
-    "section": "2023",
-    "text": "2023\n\n30k Secrets to Pre-Competitive Collaboration: Accelerating Open-source in Clinical Trials. Benedict, J. Wildfire, J. Presented at Fierce Clinical Summit, Philadelphia, PA. Sept, 2023."
-  },
-  {
-    "objectID": "vignettes.html",
-    "href": "vignettes.html",
-    "title": "Vignettes",
-    "section": "",
-    "text": "Vignettes and articles fetched from each OpenRBQM package, listed by package in the same order as the Packages tab."
-  },
-  {
-    "objectID": "vignettes.html#workr",
-    "href": "vignettes.html#workr",
-    "title": "Vignettes",
-    "section": "workr",
-    "text": "workr\n\nOverview\nLoad and Save Hooks\nIncorporating admiral\nIncorporating cards\nPharamaverse Case Study\nIncorporating sdtm.oak\nIncorporating TFL libraries like gtsummary"
-  },
-  {
-    "objectID": "vignettes.html#gsm.qtl",
-    "href": "vignettes.html#gsm.qtl",
-    "title": "Vignettes",
-    "section": "gsm.qtl",
-    "text": "gsm.qtl\n\nIntroQTL\nQualification Report for {gsm.qtl} R Package — Report generated based on the qualification tests for gsm.qtl"
-  },
-  {
-    "objectID": "vignettes.html#gsm.datasim",
-    "href": "vignettes.html#gsm.datasim",
-    "title": "Vignettes",
-    "section": "gsm.datasim",
-    "text": "gsm.datasim\n\nUnderstanding the Domain Registry\nSetting up Clinical Studies with gsm.datasim\nTest data bundles"
-  },
-  {
-    "objectID": "vignettes.html#gsm.timez",
-    "href": "vignettes.html#gsm.timez",
-    "title": "Vignettes",
-    "section": "gsm.timez",
-    "text": "gsm.timez\n\nContributorGuidelines\nCookbook\nGSM YAML Workflow: HTML Report"
-  },
-  {
-    "objectID": "vignettes.html#gsm.studykri",
-    "href": "vignettes.html#gsm.studykri",
-    "title": "Vignettes",
-    "section": "gsm.studykri",
-    "text": "gsm.studykri\n\nContributorGuidelines\nCookbook\nIn-Database Compatibility"
-  },
-  {
-    "objectID": "vignettes.html#gsm.simaerep",
-    "href": "vignettes.html#gsm.simaerep",
-    "title": "Vignettes",
-    "section": "gsm.simaerep",
-    "text": "gsm.simaerep\n\nContributorGuidelines\nCookbook\ngsm.simaerep Details"
-  },
-  {
-    "objectID": "vignettes.html#gsm.app",
-    "href": "vignettes.html#gsm.app",
-    "title": "Vignettes",
-    "section": "gsm.app",
-    "text": "gsm.app\n\nData Ingestion for GSM App\nData Preparation and App Deployment\nPlugins"
-  },
-  {
-    "objectID": "vignettes.html#qcthat",
-    "href": "vignettes.html#qcthat",
-    "title": "Vignettes",
-    "section": "qcthat",
-    "text": "qcthat\n\nBusiness process\nUser acceptance testing with ExpectUserAccepts\nSetup"
-  },
-  {
-    "objectID": "vignettes.html#gsm.utils",
-    "href": "vignettes.html#gsm.utils",
-    "title": "Vignettes",
-    "section": "gsm.utils",
-    "text": "gsm.utils\n\nAdding Examples and Other Assets to a pkgdown Site"
-  },
-  {
-    "objectID": "vignettes.html#gsm.qtl-1",
-    "href": "vignettes.html#gsm.qtl-1",
-    "title": "Vignettes",
-    "section": "gsm.qtl",
-    "text": "gsm.qtl\n\nQTL Overview"
-  },
-  {
-    "objectID": "vignettes.html#gsm.datasim-1",
-    "href": "vignettes.html#gsm.datasim-1",
-    "title": "Vignettes",
-    "section": "gsm.datasim",
-    "text": "gsm.datasim\n\ngsm.datasim Demo\nDomain Registry\nLongitudinal Data Generation\nGenerating Multiple Studies\nWorkflow-Driven Data Generation"
-  },
-  {
-    "objectID": "vignettes.html#gsm.utils-1",
-    "href": "vignettes.html#gsm.utils-1",
-    "title": "Vignettes",
-    "section": "gsm.utils",
-    "text": "gsm.utils\n\n🌖 Goodnight Moon 🌔\nGoodbye World\nHello World"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202411.html#anyone-new",
-    "href": "slides/tech_team/tech_team-202411.html#anyone-new",
-    "title": "Tech Team Meeting: 2024-11",
-    "section": "Anyone new?",
-    "text": "Anyone new?"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202411.html#digit-preferences-module",
-    "href": "slides/tech_team/tech_team-202411.html#digit-preferences-module",
-    "title": "Tech Team Meeting: 2024-11",
-    "section": "Digit Preferences Module",
-    "text": "Digit Preferences Module\n{gsm.digitpref}\n\nNo new functionality since last month.\nWelcome aboard, Lukasz!\nNext:\nShiny module\nStatistical tests"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202411.html#clustering",
-    "href": "slides/tech_team/tech_team-202411.html#clustering",
-    "title": "Tech Team Meeting: 2024-11",
-    "section": "Clustering",
-    "text": "Clustering\nAny progress?"
-  },
-  {
     "objectID": "slides/tech_team/tech_team-202407.html#jon-harmon",
     "href": "slides/tech_team/tech_team-202407.html#jon-harmon",
     "title": "Tech Team Meeting: 2024-07",
@@ -567,39 +84,25 @@
     "text": "CSM Brainstorm\n\nWe need to pick the first CSM module for the team to work on. Please drop ideas/screenshots/links in this chat and we will review at our next team meeting and select our first project!\n\n\nGitHub\nAny other ideas?\nWhat problem should we solve first?\nRoles?\n\n\n\nGet everyone to join the org.\nJeremy, do you want to talk through your responses?\nAny other ideas?\nShould we start with this?\nWhat problem can we solve first?\n\nIs there a particular function that would be helpful?\n\nWhat role does everyone plan to take?\n\nI’ll set up repository and get basic package skeleton (including GHA) set up.\nIdeally I’d love for everyone to submit & reply to issues.\nI can create the whole thing if people want, but I’ll need reviews!"
   },
   {
-    "objectID": "slides/tech_team/tech_team-202503.html#anyone-new",
-    "href": "slides/tech_team/tech_team-202503.html#anyone-new",
-    "title": "Tech Team Meeting: 2025-03",
+    "objectID": "slides/tech_team/tech_team-202411.html#anyone-new",
+    "href": "slides/tech_team/tech_team-202411.html#anyone-new",
+    "title": "Tech Team Meeting: 2024-11",
     "section": "Anyone new?",
     "text": "Anyone new?"
   },
   {
-    "objectID": "slides/tech_team/tech_team-202503.html#gsmverse",
-    "href": "slides/tech_team/tech_team-202503.html#gsmverse",
-    "title": "Tech Team Meeting: 2025-03",
-    "section": "gsm(verse)",
-    "text": "gsm(verse)\nGilead-BioStats/gsm\n\nRelease to split packages coming soon!\nWorkshop at PHUSE US Connect 2025 Orlando March 18!"
+    "objectID": "slides/tech_team/tech_team-202411.html#digit-preferences-module",
+    "href": "slides/tech_team/tech_team-202411.html#digit-preferences-module",
+    "title": "Tech Team Meeting: 2024-11",
+    "section": "Digit Preferences Module",
+    "text": "Digit Preferences Module\n{gsm.digitpref}\n\nNo new functionality since last month.\nWelcome aboard, Lukasz!\nNext:\nShiny module\nStatistical tests"
   },
   {
-    "objectID": "slides/tech_team/tech_team-202503.html#gsm.app",
-    "href": "slides/tech_team/tech_team-202503.html#gsm.app",
-    "title": "Tech Team Meeting: 2025-03",
-    "section": "gsm.app",
-    "text": "gsm.app\nGilead-BioStats/gsm.app\nComing soon: - New vignette about fnFetchData(). - Slides for workshop"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202503.html#gsm.digitpref",
-    "href": "slides/tech_team/tech_team-202503.html#gsm.digitpref",
-    "title": "Tech Team Meeting: 2025-03",
-    "section": "gsm.digitpref",
-    "text": "gsm.digitpref\nOpenRBQM/gsm.digitpref\n\nIn progress: Statistical part for digit preference"
-  },
-  {
-    "objectID": "slides/tech_team/tech_team-202503.html#gsm.ae",
-    "href": "slides/tech_team/tech_team-202503.html#gsm.ae",
-    "title": "Tech Team Meeting: 2025-03",
-    "section": "gsm.ae",
-    "text": "gsm.ae\nOpenRBQM/gsm.ae\n\nNow with issues!"
+    "objectID": "slides/tech_team/tech_team-202411.html#clustering",
+    "href": "slides/tech_team/tech_team-202411.html#clustering",
+    "title": "Tech Team Meeting: 2024-11",
+    "section": "Clustering",
+    "text": "Clustering\nAny progress?"
   },
   {
     "objectID": "slides/tech_team/tech_team-202504.html#anyone-new",
@@ -714,10 +217,416 @@
     "text": "Here are links to sample reports that are available in the {gsm} family of packages. We’re working on adding more all the time and will continue adding examples to this list as they are released.\n\nSite KRI Report\nCountry KRI Report\nEligibility Report\nCross-Study Site Risk Score Report\nQTL Report\nGood Statistical Monitoring Shiny App"
   },
   {
+    "objectID": "vignettes.html",
+    "href": "vignettes.html",
+    "title": "Vignettes",
+    "section": "",
+    "text": "Vignettes and articles fetched from each OpenRBQM package, listed by package in the same order as the Packages tab."
+  },
+  {
+    "objectID": "vignettes.html#workr",
+    "href": "vignettes.html#workr",
+    "title": "Vignettes",
+    "section": "workr",
+    "text": "workr\n\nOverview\nLoad and Save Hooks\nIncorporating admiral\nIncorporating cards\nPharamaverse Case Study\nIncorporating sdtm.oak\nIncorporating TFL libraries like gtsummary"
+  },
+  {
+    "objectID": "vignettes.html#gsm.qtl",
+    "href": "vignettes.html#gsm.qtl",
+    "title": "Vignettes",
+    "section": "gsm.qtl",
+    "text": "gsm.qtl\n\nIntroQTL\nQualification Report for {gsm.qtl} R Package — Report generated based on the qualification tests for gsm.qtl"
+  },
+  {
+    "objectID": "vignettes.html#gsm.datasim",
+    "href": "vignettes.html#gsm.datasim",
+    "title": "Vignettes",
+    "section": "gsm.datasim",
+    "text": "gsm.datasim\n\nUnderstanding the Domain Registry\nSetting up Clinical Studies with gsm.datasim\nTest data bundles"
+  },
+  {
+    "objectID": "vignettes.html#gsm.timez",
+    "href": "vignettes.html#gsm.timez",
+    "title": "Vignettes",
+    "section": "gsm.timez",
+    "text": "gsm.timez\n\nContributorGuidelines\nCookbook\nGSM YAML Workflow: HTML Report"
+  },
+  {
+    "objectID": "vignettes.html#gsm.studykri",
+    "href": "vignettes.html#gsm.studykri",
+    "title": "Vignettes",
+    "section": "gsm.studykri",
+    "text": "gsm.studykri\n\nContributorGuidelines\nCookbook\nIn-Database Compatibility"
+  },
+  {
+    "objectID": "vignettes.html#gsm.simaerep",
+    "href": "vignettes.html#gsm.simaerep",
+    "title": "Vignettes",
+    "section": "gsm.simaerep",
+    "text": "gsm.simaerep\n\nContributorGuidelines\nCookbook\ngsm.simaerep Details"
+  },
+  {
+    "objectID": "vignettes.html#gsm.app",
+    "href": "vignettes.html#gsm.app",
+    "title": "Vignettes",
+    "section": "gsm.app",
+    "text": "gsm.app\n\nData Ingestion for GSM App\nData Preparation and App Deployment\nPlugins"
+  },
+  {
+    "objectID": "vignettes.html#qcthat",
+    "href": "vignettes.html#qcthat",
+    "title": "Vignettes",
+    "section": "qcthat",
+    "text": "qcthat\n\nBusiness process\nUser acceptance testing with ExpectUserAccepts\nSetup"
+  },
+  {
+    "objectID": "vignettes.html#gsm.utils",
+    "href": "vignettes.html#gsm.utils",
+    "title": "Vignettes",
+    "section": "gsm.utils",
+    "text": "gsm.utils\n\nAdding Examples and Other Assets to a pkgdown Site"
+  },
+  {
+    "objectID": "vignettes.html#gsm.qtl-1",
+    "href": "vignettes.html#gsm.qtl-1",
+    "title": "Vignettes",
+    "section": "gsm.qtl",
+    "text": "gsm.qtl\n\nQTL Overview"
+  },
+  {
+    "objectID": "vignettes.html#gsm.datasim-1",
+    "href": "vignettes.html#gsm.datasim-1",
+    "title": "Vignettes",
+    "section": "gsm.datasim",
+    "text": "gsm.datasim\n\ngsm.datasim Demo\nDomain Registry\nLongitudinal Data Generation\nGenerating Multiple Studies\nWorkflow-Driven Data Generation"
+  },
+  {
+    "objectID": "vignettes.html#gsm.utils-1",
+    "href": "vignettes.html#gsm.utils-1",
+    "title": "Vignettes",
+    "section": "gsm.utils",
+    "text": "gsm.utils\n\n🌖 Goodnight Moon 🌔\nGoodbye World\nHello World"
+  },
+  {
+    "objectID": "packages.html",
+    "href": "packages.html",
+    "title": "Packages",
+    "section": "",
+    "text": "The OpenRBQM framework is designed to provide a robust and flexible solution for risk-based quality management. It includes a variety of packages that help streamline processes and ensure compliance with industry standards."
+  },
+  {
+    "objectID": "packages.html#package-lineage",
+    "href": "packages.html#package-lineage",
+    "title": "Packages",
+    "section": "Package lineage",
+    "text": "Package lineage\n\n\n\n\n\n\nflowchart TD\n    gsm[\"&lt;b&gt;gsm&lt;/b&gt;&lt;br/&gt;&lt;i&gt;deprecated Mar 2025&lt;/i&gt;\"]:::deprecated\n    gsm --&gt; core[\"&lt;b&gt;gsm.core&lt;/b&gt;&lt;br/&gt;analytics engine\"]\n    gsm --&gt; workr[\"&lt;b&gt;workr&lt;/b&gt;&lt;br/&gt;workflow runtime\"]\n    gsm --&gt; mapping[\"&lt;b&gt;gsm.mapping&lt;/b&gt;&lt;br/&gt;data transformation\"]\n    gsm --&gt; kri[\"&lt;b&gt;gsm.kri&lt;/b&gt;&lt;br/&gt;metrics &amp; visualization\"]\n    gsm --&gt; reporting[\"&lt;b&gt;gsm.reporting&lt;/b&gt;&lt;br/&gt;reporting data model\"]\n\n    classDef deprecated fill:#dc3545,stroke:#a71d2a,color:#fff;"
+  },
+  {
+    "objectID": "packages.html#how-the-packages-fit-together",
+    "href": "packages.html#how-the-packages-fit-together",
+    "title": "Packages",
+    "section": "How the packages fit together",
+    "text": "How the packages fit together\nTogether the successor packages form a pipeline that turns raw clinical data into monitoring reports. {workr} executes the YAML-defined workflows that drive each step, and {gsm.core} provides the analytics used to construct and evaluate the metrics.\n\n\n\n\n\n\nflowchart LR\n    raw[(\"Raw / source&lt;br/&gt;datasets\")] --&gt; mapping[\"gsm.mapping&lt;br/&gt;&lt;i&gt;map to domains&lt;/i&gt;\"]\n    mapping --&gt; kri[\"gsm.kri&lt;br/&gt;&lt;i&gt;generate & visualize metrics&lt;/i&gt;\"]\n    kri --&gt; reporting[\"gsm.reporting&lt;br/&gt;&lt;i&gt;reporting data model&lt;/i&gt;\"]\n    reporting --&gt; reports[[\"Reports\"]]\n\n    core[\"gsm.core&lt;br/&gt;&lt;i&gt;analytics engine&lt;/i&gt;\"] -. \"metric analytics\" .-&gt; kri\n    workr[\"workr&lt;br/&gt;&lt;i&gt;workflow runtime&lt;/i&gt;\"] -. \"executes workflows\" .-&gt; mapping\n    workr -.-&gt; kri\n    workr -.-&gt; reporting\n\n    classDef runtime fill:#0d6efd,stroke:#0a58ca,color:#fff;\n    class workr,core runtime;"
+  },
+  {
+    "objectID": "packages.html#package-roles",
+    "href": "packages.html#package-roles",
+    "title": "Packages",
+    "section": "Package roles",
+    "text": "Package roles\n\n\n\n\n\n\n\nPackage\nRole\n\n\n\n\n{gsm.core}\nAnalytics functionality used to construct and evaluate metrics.\n\n\n{workr}\nWorkflow runtime that executes YAML-defined steps and workflows.\n\n\n{gsm.mapping}\nWorkflows that transform raw/source datasets into the appropriate domains.\n\n\n{gsm.kri}\nWorkflows to generate metrics, plus functionality to visualize and report on them.\n\n\n{gsm.reporting}\nWorkflows to build the reporting data model needed to generate reports."
+  },
+  {
+    "objectID": "packages.html#core-packages",
+    "href": "packages.html#core-packages",
+    "title": "Packages",
+    "section": "Core Packages",
+    "text": "Core Packages\n\n\n\n\ngsm.core\nMoved to Gilead-Public/gsm.core — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.core\nThe Good Statistical Monitoring or ‘gsm’ suite of R packages provides a framework for statistical data monitoring. ‘gsm.core’ provides the analytics framework for constructing metrics, and the utility functions to run workflows.\nWebsite\n\n\n\n\n\n\nworkr\nSimple Workflows in R\nWebsite\n\n\n\n\n\n\ngsm.mapping\nMoved to Gilead-Public/gsm.mapping — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.mapping\nData mapping framework for {gsm}\nWebsite\n\n\n\n\n\n\ngsm.kri\nMoved to Gilead-Public/gsm.kri — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.kri\nProvides workflows to generate metrics and functionality to visualize and report on these metrics.\nWebsite\n\n\n\n\n\n\ngsm.reporting\nMoved to Gilead-Public/gsm.reporting — this repo only hosts a docs redirect\n\n\n\n\n\n\ngsm.reporting\nProvides workflows to generate the reporting data model needed to generate reports.\nWebsite"
+  },
+  {
+    "objectID": "packages.html#extensions-and-data",
+    "href": "packages.html#extensions-and-data",
+    "title": "Packages",
+    "section": "Extensions and Data",
+    "text": "Extensions and Data\n\n\n\n\ngsm.qtl\nNo Description Provided\nWebsite\n\n\n\n\n\n\ngsm.viz\nweb-based data viz for risk-based monitoring\nWebsite\n\n\n\n\n\n\nclindata\nSynthetic Data for testing and development\nWebsite\n\n\n\n\n\n\ngsm.datasim\nGenerates synthetic test data for the RBQM of Clinical Trials based on several parameters.\nWebsite\n\n\n\n\n\n\ngsm.timez\nGSM extension for longitudinal site monitoring; applies funnel plot scoring across sequential months to detect sites with unusual cumulative event trajectories.\nWebsite\n\n\n\n\n\n\ngsm.studykri\nBootstraps study-level KRI confidence intervals to compare a study’s KRIs against a fixed expectation or against one or more reference studies.\nWebsite\n\n\n\n\n\n\ngsm.simaerep\ngsm extension to use simaerep\nWebsite\n\n\n\n\n\n\ngsm.simaerep.viz\nJavaScript visualization library for simaerep clinical trial monitoring data, used as an htmlwidget dependency by gsm.simaerep."
+  },
+  {
+    "objectID": "packages.html#apps-and-plugins",
+    "href": "packages.html#apps-and-plugins",
+    "title": "Packages",
+    "section": "Apps and Plugins",
+    "text": "Apps and Plugins\n\n\n\n\ngsm.app\nNo Description Provided\nWebsite\n\n\n\n\n\n\ngsm.digitpref\nNo Description Provided\nWebsite\n\n\n\n\n\n\ngsm.ae\nAdverse Events Plugin\nWebsite\n\n\n\n\n\n\ngsm.query\nQuery Data Plugin\nWebsite\n\n\n\n\n\n\ngsm.pd\nProtocol Deviations gsm Plugin\nWebsite"
+  },
+  {
+    "objectID": "packages.html#quality",
+    "href": "packages.html#quality",
+    "title": "Packages",
+    "section": "Quality",
+    "text": "Quality\n\n\n\n\nqcthat\nA quality control framework for R packages used in Clinical Trials\nWebsite\n\n\n\n\n\n\ngsm.qc\nQuality Control Tests and documentation for the {gsm} suite of R packages\nWebsite\n\n\n\n\n\n\ngsm.utils\nTools to make an OpenRBQM developer’s life easier\nWebsite"
+  },
+  {
+    "objectID": "packages.html#additional-packages",
+    "href": "packages.html#additional-packages",
+    "title": "Packages",
+    "section": "Additional Packages",
+    "text": "Additional Packages\n\n\n\n\ngh.dash\nDashboards for tracking GitHub releases and milestones\nWebsite\n\n\n\n\n\n\nopen.gismo\nopen.gismo is an end-to-end platform for running workflows in R using the {workr} package on GitHub\nWebsite\n\n\n\n\n\n\ngsm.guide\nNo Description Provided\nWebsite"
+  },
+  {
+    "objectID": "packages.html#deprecated",
+    "href": "packages.html#deprecated",
+    "title": "Packages",
+    "section": "Deprecated",
+    "text": "Deprecated\n\n\n\n\ngsm\nGood Statistical Monitoring R Package\nWebsite"
+  },
+  {
+    "objectID": "outreach.html",
+    "href": "outreach.html",
+    "title": "Outreach",
+    "section": "",
+    "text": "Good Statistical Monitoring: A Flexible Open-Source Tool to Detect Risks in Clinical Trials. - Wu, G., Childress, S., Wang, Z., Roumaya, M., Stern, C. M., Dickens, C., & Wildfire, J. (2024). Therapeutic Innovation & Regulatory Science, 1-7.\nAssessing the performance of methods for central statistical monitoring of a binary or continuous outcome in multi-center trials: A simulation study. Ge, L., Wang, Z., Liu, C. C., Childress, S., Wildfire, J., & Wu, G. (2024). Contemporary Clinical Trials, 107580."
+  },
+  {
+    "objectID": "outreach.html#section",
+    "href": "outreach.html#section",
+    "title": "Outreach",
+    "section": "2026",
+    "text": "2026\n\nGSM / RBQM — 2026 Year in Review. End-of-year readout: releases, pull requests, new metrics, new reports and live examples. December 2026. Slides"
+  },
+  {
+    "objectID": "outreach.html#section-1",
+    "href": "outreach.html#section-1",
+    "title": "Outreach",
+    "section": "2025",
+    "text": "2025\n\nOpenRBQM Extended: Endpoint Monitoring, Root-cause Analysis, and Workflows. Childress, S. Wildfire, J. Presented at Phuse US Connect, Orlando, Fla. March 2025.\nRBQM Workshop - Building Open-Source Tools paired with Central Monitoring Best Practice. Wildfire, J. Presented at Phuse US Connect, Orlando, Fla. March 2025. Website\n{gsm.app}: Extensible Clinical Trial Monitoring Apps. Harmon, J. Wildfire J. Submitted for presentation at Shiny Conf, Virtual. April 2025.\nIntro to {gsm.aesimrep} (title TBD). Koneswarakantha, B. Submitted for presentation at SCDM EMEA, Brussels, Belgium. April 2025.\nCollaborative Industry Open Source Solutions for Clinical Trial Quality Management. Koneswarakantha, B. Submitted for presentation at Phuse CSS, Utrecht, the Netherlands. May 2025.\nIntroducing {grail} an OpenRBQM R package for actioning RBQM Risk Signals. Maxwell, L. Submitted for presentation at UseR in Durham, NC. May 2025.\nTitle: Enhancing Risk Signal and Action Management with ML Prediction and AI-Driven Generation in Risk-Based Monitoring of Clinical Trial Data. Wang, Z. Submitted for presentation at JSM in Nashville, Tennessee. August 2025."
+  },
+  {
+    "objectID": "outreach.html#section-2",
+    "href": "outreach.html#section-2",
+    "title": "Outreach",
+    "section": "2024",
+    "text": "2024\n\nGood Statistical Monitoring {gsm}: An R Package for Risk-Based Monitoring and Clinical Trial Analytics. Wildfire, J. Roumaya, M. Presented at Phuse Connect in Washington DC. March, 2024.\nLeveraging GitHub Actions and Continuous Integration in R Package Qualification. Roumaya, M. Stackhouse, M. Wildfire J. Presented at Phuse Connect in Washington DC. March, 2024.\nOpen-Source RBQM Software Development. Wildfire, J. Wu, G. Presented at BBSW, San Francisco, Ca. October 2024."
+  },
+  {
+    "objectID": "outreach.html#section-3",
+    "href": "outreach.html#section-3",
+    "title": "Outreach",
+    "section": "2023",
+    "text": "2023\n\n30k Secrets to Pre-Competitive Collaboration: Accelerating Open-source in Clinical Trials. Benedict, J. Wildfire, J. Presented at Fierce Clinical Summit, Philadelphia, PA. Sept, 2023."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "OpenRBQM",
+    "section": "",
+    "text": "OpenRBQM: Pre-Competitive Collaboration on Open-Source Software for RBQM"
+  },
+  {
+    "objectID": "index.html#explore",
+    "href": "index.html#explore",
+    "title": "OpenRBQM",
+    "section": "Explore",
+    "text": "Explore\n\n\n\n\n📦 Packages\nThe OpenRBQM ecosystem of open-source R packages.\nExplore →\n\n\n\n\n\n\n🗂️ Vignettes\nPackage vignettes and documentation.\nView →\n\n\n\n\n\n\n📰 Outreach\nPublications, presentations, and project updates.\nRead →\n\n\n\n\n\n\n💬 News\nRelease notes for OpenRBQM packages, grouped by quarter.\nView →\n\n\n\n\n\n\n❓ Getting Started\nGet started, find answers, and learn how to contribute.\nGet started →\n\n\n\n\n\n\n👥 Tech Team Meetings\nSlides and notes from OpenRBQM tech team meetings.\nBrowse →"
+  },
+  {
+    "objectID": "index.html#problem-statement",
+    "href": "index.html#problem-statement",
+    "title": "OpenRBQM",
+    "section": "Problem Statement",
+    "text": "Problem Statement\nRisk-based quality management (RBQM) is a regulatory-recommended approach to detect and effectively manage risk in a clinical trial. While there is a significant body of literature describing RBQM implementation and best practices (1, 2), there are few publicly available open-source tools for RBQM available. Instead, commercial tools and custom company-specific RBQM implementations currently serve as the industry standard for RBQM implementation."
+  },
+  {
     "objectID": "tech_team-meetings.html",
     "href": "tech_team-meetings.html",
     "title": "Tech Team Meetings",
     "section": "",
     "text": "2024-07\n2024-09\n2024-10\n2024-11\n2024-12\n2025-02\n2025-03\n2025-04"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#anyone-new",
+    "href": "slides/tech_team/tech_team-template.html#anyone-new",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "Anyone new?",
+    "text": "Anyone new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#gsm",
+    "href": "slides/tech_team/tech_team-template.html#gsm",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "gsm",
+    "text": "gsm\nGilead-BioStats/gsm\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#openrbqm",
+    "href": "slides/tech_team/tech_team-template.html#openrbqm",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "openrbqm",
+    "text": "openrbqm\nOpenRBQM/openrbqm\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#gsm.app",
+    "href": "slides/tech_team/tech_team-template.html#gsm.app",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "gsm.app",
+    "text": "gsm.app\nGilead-BioStats/gsm.app\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#gsm.digitpref",
+    "href": "slides/tech_team/tech_team-template.html#gsm.digitpref",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "gsm.digitpref",
+    "text": "gsm.digitpref\nOpenRBQM/gsm.digitpref\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#gsm.ae",
+    "href": "slides/tech_team/tech_team-template.html#gsm.ae",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "gsm.ae",
+    "text": "gsm.ae\nOpenRBQM/gsm.ae\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-template.html#gsm.query",
+    "href": "slides/tech_team/tech_team-template.html#gsm.query",
+    "title": "Tech Team Meeting: 2025-MM",
+    "section": "gsm.query",
+    "text": "gsm.query\nOpenRBQM/gsm.query\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202503.html#anyone-new",
+    "href": "slides/tech_team/tech_team-202503.html#anyone-new",
+    "title": "Tech Team Meeting: 2025-03",
+    "section": "Anyone new?",
+    "text": "Anyone new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202503.html#gsmverse",
+    "href": "slides/tech_team/tech_team-202503.html#gsmverse",
+    "title": "Tech Team Meeting: 2025-03",
+    "section": "gsm(verse)",
+    "text": "gsm(verse)\nGilead-BioStats/gsm\n\nRelease to split packages coming soon!\nWorkshop at PHUSE US Connect 2025 Orlando March 18!"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202503.html#gsm.app",
+    "href": "slides/tech_team/tech_team-202503.html#gsm.app",
+    "title": "Tech Team Meeting: 2025-03",
+    "section": "gsm.app",
+    "text": "gsm.app\nGilead-BioStats/gsm.app\nComing soon: - New vignette about fnFetchData(). - Slides for workshop"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202503.html#gsm.digitpref",
+    "href": "slides/tech_team/tech_team-202503.html#gsm.digitpref",
+    "title": "Tech Team Meeting: 2025-03",
+    "section": "gsm.digitpref",
+    "text": "gsm.digitpref\nOpenRBQM/gsm.digitpref\n\nIn progress: Statistical part for digit preference"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202503.html#gsm.ae",
+    "href": "slides/tech_team/tech_team-202503.html#gsm.ae",
+    "title": "Tech Team Meeting: 2025-03",
+    "section": "gsm.ae",
+    "text": "gsm.ae\nOpenRBQM/gsm.ae\n\nNow with issues!"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202409.html#anyone-new",
+    "href": "slides/tech_team/tech_team-202409.html#anyone-new",
+    "title": "Tech Team Meeting: 2024-09",
+    "section": "Anyone new?",
+    "text": "Anyone new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202409.html#digit-preferences-module",
+    "href": "slides/tech_team/tech_team-202409.html#digit-preferences-module",
+    "title": "Tech Team Meeting: 2024-09",
+    "section": "Digit Preferences Module",
+    "text": "Digit Preferences Module\n\nGitHub Discussion\n{gsm.digitpref} repo\n(discuss)\n\nWho wants to contribute?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202409.html#csm-brainstorm",
+    "href": "slides/tech_team/tech_team-202409.html#csm-brainstorm",
+    "title": "Tech Team Meeting: 2024-09",
+    "section": "CSM Brainstorm",
+    "text": "CSM Brainstorm\n\nGitHub Discussion\n\nNew comment by Lawrence!\n\n(discuss clustering or push to October)"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#anyone-new",
+    "href": "slides/tech_team/tech_team-202502.html#anyone-new",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "Anyone new?",
+    "text": "Anyone new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm",
+    "href": "slides/tech_team/tech_team-202502.html#gsm",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm",
+    "text": "gsm\nGilead-BioStats/gsm\n\nSplitting into multiple packages.\nSee {openrbqm} on next slide."
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#openrbqm",
+    "href": "slides/tech_team/tech_team-202502.html#openrbqm",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "openrbqm",
+    "text": "openrbqm\nOpenRBQM/openrbqm\n\nWhat’s new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm.simaerep",
+    "href": "slides/tech_team/tech_team-202502.html#gsm.simaerep",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm.simaerep",
+    "text": "gsm.simaerep\nIMPALA-Consortium/gsm.simaerep\n\nBjörn Koneswarakantha @ Roche"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm.app",
+    "href": "slides/tech_team/tech_team-202502.html#gsm.app",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm.app",
+    "text": "gsm.app\nGilead-BioStats/gsm.app\n\nSample app\nSplitting plugins off into packages\n\nSee upcoming slides"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm.digitpref",
+    "href": "slides/tech_team/tech_team-202502.html#gsm.digitpref",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm.digitpref",
+    "text": "gsm.digitpref\nOpenRBQM/gsm.digitpref"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm.digitpref-cont",
+    "href": "slides/tech_team/tech_team-202502.html#gsm.digitpref-cont",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm.digitpref (cont)",
+    "text": "gsm.digitpref (cont)\nOpenRBQM/gsm.digitpref\n\nStatistical analysis coming soon via Łukasz Pietrych"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm.ae",
+    "href": "slides/tech_team/tech_team-202502.html#gsm.ae",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm.ae",
+    "text": "gsm.ae\nOpenRBQM/gsm.ae\n\nSplitting off Adverse Events module from {gsm.app}"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202502.html#gsm.query",
+    "href": "slides/tech_team/tech_team-202502.html#gsm.query",
+    "title": "Tech Team Meeting: 2025-02",
+    "section": "gsm.query",
+    "text": "gsm.query\nOpenRBQM/gsm.query\n\nPlaceholder for shiny modules/plugin for query data."
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202410.html#anyone-new",
+    "href": "slides/tech_team/tech_team-202410.html#anyone-new",
+    "title": "Tech Team Meeting: 2024-10",
+    "section": "Anyone new?",
+    "text": "Anyone new?"
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202410.html#digit-preferences-module",
+    "href": "slides/tech_team/tech_team-202410.html#digit-preferences-module",
+    "title": "Tech Team Meeting: 2024-10",
+    "section": "Digit Preferences Module",
+    "text": "Digit Preferences Module\n\n{gsm.digitpref} has 2 functions!\n\nsplitByPlace(): Split a vector into a table of place values\nstackedDigitChart(): Plot digit distribution by group\nNext: The bridge between those two.\nLater: Shiny module."
+  },
+  {
+    "objectID": "slides/tech_team/tech_team-202410.html#clustering",
+    "href": "slides/tech_team/tech_team-202410.html#clustering",
+    "title": "Tech Team Meeting: 2024-10",
+    "section": "Clustering",
+    "text": "Clustering\nAny progress?"
   }
 ]
