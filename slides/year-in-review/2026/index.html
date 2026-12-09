@@ -224,6 +224,13 @@
   .slide:has(.talk.next) h2 { font-size:58px; margin-bottom:4px; }
   .slide:has(.talk.next) .talks { margin-bottom:22px; }
   .slide:has(.talk.next) h3 { margin-bottom:10px; }
+  .talks .span2 { grid-column:span 2; }
+  .talks.three.wide1 { grid-template-columns:1.35fr 1fr 1fr; }
+  .talks.wide1 h3 { white-space:nowrap; }
+  .talks.wide1 .talk .t { font-size:28px; }
+  .talks .pair { display:grid; grid-template-columns:1fr 1fr; gap:24px 28px; }
+  .talks > div:has(> h3), .talks .pair > .talk { display:flex; flex-direction:column; }
+  .talks > div:has(> h3) > .talk, .talks > div:has(> h3) > .pair { flex:1; }
   .talk.comm { border-left-color:var(--spec-6); background:color-mix(in srgb, var(--spec-6) 7%, var(--card)); }
   .talk .cbadge { margin-left:10px; padding:2px 10px; border-radius:99px; background:color-mix(in srgb, var(--spec-6) 18%, transparent); color:var(--mark-6); letter-spacing:.08em; text-transform:uppercase; font-weight:600; }
 
@@ -259,7 +266,7 @@
   <div class="stats four">
     <div class="stat"><div class="label">Metrics</div><div class="figure">28</div><div class="small">9 released · <span class="q4n">4 in Q4</span> · <span class="commn">15 community</span></div></div>
     <div class="stat"><div class="label">Reports</div><div class="figure">10</div><div class="small">4 released · <span class="q4n">4 in Q4</span> · <span class="commn">2 community</span></div></div>
-    <div class="stat"><div class="label">Presentations</div><div class="figure">6</div><div class="small"><span class="q4n">2 best in stream</span> · <span class="commn">1 community</span></div></div>
+    <div class="stat"><div class="label">Presentations</div><div class="figure">7</div><div class="small"><span class="q4n">2 best in stream</span> · <span class="commn">1 community</span></div></div>
     <div class="stat"><div class="label">Open-source releases</div><div class="figure">61</div><div class="small">56 gsm · <span class="commn">5 community</span> · 1,340 PRs</div></div>
   </div>
   <ul class="hexlist">
@@ -267,7 +274,7 @@
     <li><b class="lead">New reports:</b> Eligibility (CTQ), Premature Deaths, IP Monitoring and Repeat Measurements, each with a live example you can open.</li>
     <li><b class="lead">Coming in Q4:</b> an action-weighted Site Risk Score, the gsm.dash CTQ Oversight Dashboard, Site Burden and Enrollment Share KRIs, and AE severity grading.</li>
     <li class="comm"><b class="lead">Community collaboration:</b> the <a href="https://github.com/IMPALA-Consortium">IMPALA Consortium</a> built 15 metrics and 2 reports on the gsm framework this year, in gsm.studykri, gsm.ctas and gsm.timez.</li>
-    <li><b class="lead">Presentations:</b> 6 talks at PHUSE US Connect, a PHUSE Single Day Event, PHUSE EU Connect and R/Pharma, two of them best in stream.</li>
+    <li><b class="lead">Presentations:</b> 7 talks at PHUSE US Connect, a PHUSE Single Day Event, PHUSE EU Connect and R/Pharma, two of them best in stream.</li>
   </ul>
   <p class="source">Source: GitHub · 2026-01-01 → 2026-12-03 · Q4 items are open pull requests as of 2026-12-09 · community = IMPALA Consortium gsm.* packages</p>
 </section>
@@ -347,12 +354,15 @@
     <div class="talk award"><div class="kind">TALK <span class="badge">Best in stream</span></div><div class="t"><a href="https://github.com/Gilead-Public/workr/blob/dev/slides/index.qmd">{workr}: a very simple R data pipeline</a></div><div class="who">Zelos Zhu, Jeremy Wildfire · <a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/US/Austin/PAP_OS17.pdf">paper</a> · <a href="https://gilead-public.github.io/workr/articles/Overview.html">article</a></div></div>
     <div class="talk"><div class="kind">TALK</div><div class="t"><a href="https://gilead-public.github.io/qcthat/slides/introduction.html">Audit-Ready R Package Qualification with {qcthat}</a></div><div class="who">Natalia Andriychuk, Jon Harmon</div></div>
   </div>
-  <div class="talks">
+  <div class="talks three wide1">
     <div><h3>PHUSE EU Connect · Glasgow, November</h3>
       <div class="talk comm"><div class="kind">TALK · OS09 <span class="cbadge">IMPALA Consortium</span></div><div class="t"><a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PRE_OS09.pdf">Cross-Industry Evaluation of Open-Source R Packages for Clinical Trial Quality Management</a></div><div class="who">Bjoern Koneswarakantha (Roche), Allan Hummer (Boehringer Ingelheim) · <a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PAP_OS09.pdf">paper</a></div></div>
     </div>
-    <div><h3>R/Pharma</h3>
-      <div class="talk"><div class="kind">KEYNOTE</div><div class="t"><a href="https://jwildfire.github.io/keynote/">Building open-source clinical trial tools with agentic AI</a></div><div class="who">Jeremy Wildfire</div></div>
+    <div class="span2"><h3>R/Pharma</h3>
+      <div class="pair">
+        <div class="talk"><div class="kind">KEYNOTE</div><div class="t"><a href="https://jwildfire.github.io/keynote/">Building open-source clinical trial tools with agentic AI</a></div><div class="who">Jeremy Wildfire</div></div>
+        <div class="talk"><div class="kind">TALK</div><div class="t"><a href="https://gilead-public.github.io/qcthat/">Audit-Ready R Package Qualification with {qcthat}</a></div><div class="who">Natalia Andriychuk, Jon Harmon</div></div>
+      </div>
     </div>
   </div>
   <h3>PHUSE Single Day Event · Foster City, 6 August</h3>
