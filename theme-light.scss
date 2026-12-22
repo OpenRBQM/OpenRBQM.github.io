@@ -1,6 +1,10 @@
 /*-- scss:defaults --*/
 
-// Link color for the light (flatly) theme: classic blue instead of the
-// theme's default green.
-$link-color: #1b6ec2;
-$link-hover-color: #14538d;
+// Teal from the shared spectrum. The rest of the look is in styles.css.
+$link-color: #007f7a;
+$link-hover-color: #005c58;
+$body-bg: #fafaf8;
+$body-color: #1f2328;
+$navbar-bg: #fafaf8;
+$navbar-fg: #5b6470;
+$navbar-hl: #1f2328;

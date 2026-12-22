@@ -1,0 +1,16 @@
+---
+title: "Pipelines"
+description: "Pick a report to trace it back through its reporting tables, metrics and mapped data to the raw datasets it needs."
+page-layout: full
+toc: false
+css: assets/catalog.css
+include-after-body:
+  text: <script src="assets/catalog.js"></script>
+---
+
+```{=html}
+<div class="cat">
+<div class="pipe"><div><select class="pick" id="pick" aria-label="Report"></select><div class="list" id="plist"></div></div><div id="pbody"></div></div>
+<p class="small" id="stamp"></p>
+</div>
+```

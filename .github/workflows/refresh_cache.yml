@@ -40,6 +40,21 @@ jobs:
           cp -r _freeze _freeze.bak 2>/dev/null || true
           rm -rf _freeze/packages _freeze/vignettes
 
+      # A failed harvest leaves data/catalog.json as it was, so the site still builds.
+      - name: Rebuild the component catalog
+        continue-on-error: true
+        run: Rscript scripts/harvest_catalog.R
+        timeout-minutes: 15
+        env:
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Take pictures of new example reports
+        continue-on-error: true
+        run: |
+          command -v convert || { sudo apt-get update -qq; sudo apt-get install -y -qq imagemagick; }
+          python3 scripts/report_shots.py
+        timeout-minutes: 10
+
       - name: Render & Publish
         id: render
         uses: quarto-dev/quarto-actions/publish@v2
@@ -69,11 +84,13 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
           add-paths: |
             _freeze
+            data/catalog.json
+            assets/shots
           branch: auto/refresh-cache
           branch-suffix: timestamp
           commit-message: 'chore: refresh package/vignette data cache'
           title: 'chore: refresh package/vignette data cache'
-          body: 'Automated update: refreshed committed `_freeze` cache for dynamic package/vignette pages.'
+          body: 'Automated update: refreshed the component catalog and the committed `_freeze` cache for dynamic package/vignette pages.'
           assignees: nandriychuk
           delete-branch: true
           committer: github-actions[bot] <github-actions[bot]@users.noreply.github.com>

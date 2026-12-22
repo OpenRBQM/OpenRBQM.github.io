@@ -31,7 +31,7 @@ The {gsm} framework is designed to be highly modular and customizable. The secti
 
 ## What reports are available for my study?
 
-Here are links to sample reports that are available in the {gsm} family of packages. We're working on adding more all the time and will continue adding examples to this list as they are released.
+The [Reports](reports.qmd) page lists every report the packages can build, with a live example where one is published. These are good places to start:
 
 -   [Site KRI Report](https://gilead-biostats.github.io/gsm.kri/examples/Example_SiteReport.html)
 -   [Country KRI Report](https://gilead-biostats.github.io/gsm.kri/examples/Example_CountryReport.html)

@@ -4,6 +4,9 @@ project:
   resources:
     - "slides/year-in-review/**"
     - "posts/**"
+    # Read by assets/catalog.js on the home, Pipelines, Metrics and Reports pages.
+    - "data/catalog.json"
+    - "assets/**"
 
 # Cache computational output so the site builds even when the GitHub API is
 # unreachable or rate-limited. Re-runs only when a source .qmd changes.
@@ -25,18 +28,28 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: pipelines.qmd
+        text: Pipelines
+      - href: metrics.qmd
+        text: Metrics
+      - href: reports.qmd
+        text: Reports
       - href: packages.qmd
         text: Packages
-      - href: vignettes.qmd
-        text: Vignettes
-      - href: outreach.qmd
-        text: Outreach
-      - href: news.qmd
-        text: News
-      - href: help.qmd
-        text: Getting Started
-      - href: tech_team-meetings.qmd
-        text: Tech Team Meetings
+      - text: Learn
+        menu:
+          - href: help.qmd
+            text: Getting Started
+          - href: vignettes.qmd
+            text: Vignettes
+      - text: Community
+        menu:
+          - href: news.qmd
+            text: News
+          - href: outreach.qmd
+            text: Outreach
+          - href: tech_team-meetings.qmd
+            text: Tech Team Meetings
   page-footer:
     left: "© 2024–2026 OpenRBQM · Released under the MIT License"
     center: "A PHUSE pre-competitive collaboration on open-source RBQM software"
@@ -47,8 +60,14 @@ website:
 format:
   html:
     theme:
-      dark: [darkly, theme-dark.scss]
       light: [flatly, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
+    respect-user-color-scheme: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif&family=IBM+Plex+Mono:wght@400;500&display=swap">
     css: styles.css
     toc: true
     link-external-newwindow: true

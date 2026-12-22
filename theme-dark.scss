@@ -1,9 +1,13 @@
 /*-- scss:defaults --*/
 
-// Link color for the dark (darkly) theme: bright, light-sky blue for good
-// contrast on the dark background.
-$link-color: #8ec7f2;
-$link-hover-color: #dcefff;
+// The same teal, lightened for contrast on the dark background.
+$link-color: #5fd0ca;
+$link-hover-color: #a5e6e2;
+$body-bg: #14161a;
+$body-color: #e7e9ec;
+$navbar-bg: #14161a;
+$navbar-fg: #a9b1bb;
+$navbar-hl: #e7e9ec;
 
 /*-- scss:rules --*/
 
