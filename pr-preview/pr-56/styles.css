@@ -1,0 +1,74 @@
+/* css styles */
+
+/* Navigation cards (home page + package list).
+   Colors come from the tokens below, so cards work in both modes. */
+.nav-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nav-card:hover,
+.nav-card:focus-within {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Card links: no underline until hover, inherit theme link color. */
+.nav-card a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-card a:hover {
+  text-decoration: underline;
+}
+
+/* Tidy up spacing of card headings. */
+.nav-card .card-body h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+/* Look shared with safetygraphics.github.io: paper, serif headings and a row of
+   hexagons. Quarto marks the body with the active mode, which picks the tokens. */
+:root {
+  --s0:#d87972;--s1:#c78a3b;--s2:#77a95b;--s3:#00afa9;--s4:#519fdd;--s5:#988bdd;--s6:#c67bb6;--s7:#7d8894;
+  --hex-mask:url("data:image/svg+xml;utf8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'6.928' height%3D'9.000' viewBox%3D'0 0 6.928 9.000'%3E%3Cg fill%3D'none' stroke%3D'%23000' stroke-width%3D'0.9'%3E%3Cpolygon points%3D'3.464%2C0.50 6.928%2C2.50 6.928%2C6.50 3.464%2C8.50 0.000%2C6.50 0.000%2C2.50'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  --clip:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  --sans:"Instrument Sans",system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+body.quarto-light {
+  --bg:#fafaf8;--rail:#f3f4f1;--ink:#1f2328;--soft:#5b6470;--faint:#737c87;--card:#fff;--rule:#e4e6e3;
+  --accent:#007f7a;--accent-deep:#005c58;--accent-soft:rgba(0,127,122,.10);--on-accent:#fff;--s8:#9a6b5a;
+}
+body.quarto-dark {
+  --bg:#14161a;--rail:#1a1d22;--ink:#e7e9ec;--soft:#a9b1bb;--faint:#8f98a3;--card:#1d2026;--rule:#2e333a;
+  --accent:#5fd0ca;--accent-deep:#a5e6e2;--accent-soft:rgba(95,208,202,.13);--on-accent:#14161a;--s8:#c79a88;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--sans); }
+body h1, body h2, body h3, body h4, .navbar-title { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01em; }
+#title-block-header .title { font-size: clamp(2.1rem, 4.4vw, 3.2rem); line-height: 1.1; }
+#title-block-header .description { color: var(--soft); font-size: 1.08rem; max-width: 44rem; }
+main.content h2 { border-bottom-color: var(--rule); }
+.card { background: var(--card); border-color: var(--rule); border-radius: 12px; color: var(--ink); }
+
+/* Navbar and footer: paper, with the hexagon strip as the dividing line. */
+#quarto-header { background: var(--bg); }
+#quarto-header .navbar { background: var(--bg) !important; padding-block: 0.3rem; }
+#quarto-header::after, .footer::before {
+  content: ""; display: block; height: 9px;
+  background: linear-gradient(90deg, var(--s0), var(--s1), var(--s2), var(--s3), var(--s4), var(--s5), var(--s6));
+  -webkit-mask: var(--hex-mask) repeat-x left top / auto 9px; mask: var(--hex-mask) repeat-x left top / auto 9px;
+}
+#quarto-header .navbar-title { color: var(--ink); font-size: 1.45rem; }
+#quarto-header .navbar-title::before {
+  content: ""; display: inline-block; width: 1.2rem; height: 1.36rem; margin-right: 0.55rem; vertical-align: -0.2rem;
+  background: var(--accent); clip-path: var(--clip);
+}
+#quarto-header .nav-link, #quarto-header .quarto-navigation-tool, #quarto-header .bi { color: var(--soft); }
+#quarto-header .nav-link:hover { color: var(--ink); }
+#quarto-header .nav-link.active { color: var(--ink); box-shadow: inset 0 -2px var(--accent); }
+#quarto-header .dropdown-menu { background: var(--card); border-color: var(--rule); }
+#quarto-header .dropdown-item { color: var(--ink); }
+#quarto-header .dropdown-item:hover { background: var(--accent-soft); color: var(--accent-deep); }
+#quarto-header .navbar-toggler { color: var(--ink); border-color: var(--rule); }
+.footer, .footer .nav-footer { background: var(--bg); color: var(--soft); border-top: 0; }
