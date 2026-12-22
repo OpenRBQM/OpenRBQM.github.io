@@ -19,7 +19,8 @@ Imports:
     jsonlite,
     purrr,
     rmarkdown,
-    stringr
+    stringr,
+    yaml
 Suggests:
     testthat (>= 3.0.0)
 Remotes:

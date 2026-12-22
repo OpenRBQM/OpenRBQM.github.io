@@ -1,0 +1,16 @@
+---
+title: "Reports"
+description: "Every report the packages can build. Pictures come from the live example each package publishes."
+page-layout: full
+toc: false
+css: assets/catalog.css
+include-after-body:
+  text: <script src="assets/catalog.js"></script>
+---
+
+```{=html}
+<div class="cat">
+<div class="bar" id="rbar"></div><p class="count small" id="rcount" role="status"></p><div class="gal" id="rlist"></div>
+<p class="small" id="stamp"></p>
+</div>
+```

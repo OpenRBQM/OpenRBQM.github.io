@@ -1,0 +1,16 @@
+---
+title: "Metrics"
+description: "Grouped by the data each one looks at. The same metric can come at several levels, and from packages that score it differently."
+page-layout: full
+toc: false
+css: assets/catalog.css
+include-after-body:
+  text: <script src="assets/catalog.js"></script>
+---
+
+```{=html}
+<div class="cat">
+<div class="bar" id="mbar"></div><p class="count small" id="mcount" role="status"></p><div id="mlist"></div>
+<p class="small" id="stamp"></p>
+</div>
+```

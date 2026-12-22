@@ -1,81 +1,27 @@
 ---
-title: "OpenRBQM"
+pagetitle: "OpenRBQM"
 description: "Open-source software for risk-based quality management (RBQM) in clinical trials — a PHUSE pre-competitive collaboration."
+page-layout: full
+toc: false
+css: assets/catalog.css
+include-after-body:
+  text: <script src="assets/catalog.js"></script>
 ---
 
-[OpenRBQM: Pre-Competitive Collaboration on Open-Source Software for RBQM](https://advance.hub.phuse.global/wiki/spaces/WEL/pages/26811224/OpenRBQM+Pre-Competitive+Collaboration+on+Open-Source+Software+for+RBQM)
-
-## Explore
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-::: {.card .h-100 .nav-card}
-::: {.card-body}
-#### 📦 Packages
-The OpenRBQM ecosystem of open-source R packages.
-
-[Explore →](packages.qmd)
-:::
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-::: {.card .h-100 .nav-card}
-::: {.card-body}
-#### 🗂️ Vignettes
-Package vignettes and documentation.
-
-[View →](vignettes.qmd)
-:::
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-::: {.card .h-100 .nav-card}
-::: {.card-body}
-#### 📰 Outreach
-Publications, presentations, and project updates.
-
-[Read →](outreach.qmd)
-:::
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-::: {.card .h-100 .nav-card}
-::: {.card-body}
-#### 💬 News
-Release notes for OpenRBQM packages, grouped by quarter.
-
-[View →](news.qmd)
-:::
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-::: {.card .h-100 .nav-card}
-::: {.card-body}
-#### ❓ Getting Started
-Get started, find answers, and learn how to contribute.
-
-[Get started →](help.qmd)
-:::
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6 .g-col-lg-4}
-::: {.card .h-100 .nav-card}
-::: {.card-body}
-#### 👥 Tech Team Meetings
-Slides and notes from OpenRBQM tech team meetings.
-
-[Browse →](tech_team-meetings.qmd)
-:::
-:::
-:::
-
-:::
+```{=html}
+<div class="cat">
+<div class="hero">
+<h1>Open source tools for risk-based quality management in clinical trials</h1>
+<p class="lede">R packages that turn study data into risk metrics and monitoring reports, built in the open as a <a href="https://advance.hub.phuse.global/wiki/spaces/WEL/pages/26811224/OpenRBQM+Pre-Competitive+Collaboration+on+Open-Source+Software+for+RBQM">PHUSE collaboration</a>.</p>
+<div class="map" id="map"></div>
+</div>
+<section><div class="sechead"><h2>See what comes out</h2><a id="allrep" href="reports.html">All reports</a></div><div class="gal" id="homegal"></div></section>
+<section class="two">
+<div><div class="sechead"><h2>Latest releases</h2><a href="news.html">All news</a></div><ul class="rel" id="rel"></ul></div>
+<div><h2>Run your first metric</h2><ol class="steps"><li>Install <code>workr</code>, <code>gsm.core</code>, <code>gsm.mapping</code> and <code>gsm.kri</code>.</li><li>Pick a <a href="metrics.html">metric</a> or a <a href="reports.html">report</a>. Its page gives you the code to load it.</li><li>Follow the <a href="help.html">getting started guide</a> to run it on example data, then on your own.</li></ol></div>
+</section>
+</div>
+```
 
 ## Problem Statement
 
